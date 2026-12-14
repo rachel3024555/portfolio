@@ -1,0 +1,2179 @@
+{
+ "heroes": [
+  {
+   "project": "eat-well-yangmei",
+   "title": "Eat Well in Yangmei",
+   "titleZh": "食在梅好",
+   "type": "Exhibitions & Graphic Design",
+   "typeZh": "展覽與平面設計",
+   "year": "2024",
+   "src": "images/work/eat-well-yangmei/home-hero.webp",
+   "still": "",
+   "w": 1562,
+   "h": 1600
+  },
+  {
+   "project": "red-dragon-fruit",
+   "title": "The Metamorphosis of the Little Red Dragon Fruit",
+   "titleZh": "小仙紅龍果變形記",
+   "type": "Books & Publishing",
+   "typeZh": "書籍與出版",
+   "year": "2024",
+   "src": "images/work/red-dragon-fruit/home-hero.webp",
+   "still": "",
+   "w": 1600,
+   "h": 488
+  },
+  {
+   "project": "cats-in-competition",
+   "title": "Cats in Competition",
+   "titleZh": "運動貓貓",
+   "type": "Characters & IP",
+   "typeZh": "角色與 IP",
+   "year": "",
+   "src": "images/work/cats-in-competition/home-hero.webp",
+   "still": "",
+   "w": 559,
+   "h": 605
+  },
+  {
+   "project": "taoyuan-design-cool",
+   "title": "Taoyuan Design Cool – Gift Design",
+   "titleZh": "桃園設計庫伴手禮",
+   "type": "Packaging & Merchandise",
+   "typeZh": "包裝與周邊商品",
+   "year": "2023",
+   "src": "images/work/taoyuan-design-cool/home-hero.webp",
+   "still": "",
+   "w": 1600,
+   "h": 1173
+  },
+  {
+   "project": "gift-yangmei",
+   "title": "Yangmei Principal Cat – Souvenir & Gift Design",
+   "titleZh": "揚眉貓校長禮品設計",
+   "type": "Characters & IP",
+   "typeZh": "角色與 IP",
+   "year": "",
+   "src": "images/work/gift-yangmei/home-hero.webp",
+   "still": "",
+   "w": 1600,
+   "h": 1214
+  }
+ ],
+ "categories": [
+  {
+   "slug": "characters",
+   "name": "Characters & IP",
+   "nameZh": "角色與 IP",
+   "items": [
+    {
+     "project": "red-dragon-fruit",
+     "title": "The Metamorphosis of the Little Red Dragon Fruit",
+     "titleZh": "小仙紅龍果變形記",
+     "type": "Books & Publishing",
+     "year": "2024",
+     "thumb": "images/work/red-dragon-fruit/character-design-thumb.webp",
+     "src": "images/work/red-dragon-fruit/character-design.webp",
+     "w": 900,
+     "h": 271,
+     "label": "Character Design",
+     "labelZh": "角色設計",
+     "anchor": "character-design"
+    },
+    {
+     "project": "cats-in-competition",
+     "title": "Cats in Competition",
+     "titleZh": "運動貓貓",
+     "type": "Character Design",
+     "year": "",
+     "thumb": "images/work/cats-in-competition/main-illustration-thumb.webp",
+     "src": "images/work/cats-in-competition/main-illustration.webp",
+     "w": 900,
+     "h": 600,
+     "label": "Cats Take on Sports",
+     "labelZh": "運動貓貓",
+     "anchor": "cats-take-on-sports"
+    },
+    {
+     "project": "cats-in-competition",
+     "title": "Cats in Competition",
+     "titleZh": "運動貓貓",
+     "type": "Character Design",
+     "year": "",
+     "thumb": "images/work/cats-in-competition/main-illustration2-thumb.webp",
+     "src": "images/work/cats-in-competition/main-illustration2.webp",
+     "w": 900,
+     "h": 900,
+     "label": "This is a short animation series, with one of the animations reaching over 2.4 million views on Instagram.",
+     "labelZh": "這是一系列短動畫，其中一支在 Instagram 上的觀看次數超過 240 萬。",
+     "anchor": "cats-playing-badminton"
+    },
+    {
+     "project": "gift-yangmei",
+     "title": "Yangmei Principal Cat – Souvenir & Gift Design",
+     "titleZh": "揚眉貓校長禮品設計",
+     "type": "Character IP",
+     "year": "",
+     "thumb": "images/work/gift-yangmei/principal-cat-thumb.webp",
+     "src": "images/work/gift-yangmei/principal-cat.webp",
+     "w": 809,
+     "h": 900,
+     "label": "The official mascot of Yangmei Story Park.",
+     "labelZh": "楊梅故事園區的官方吉祥物。",
+     "anchor": "yangmei-principal-cat"
+    },
+    {
+     "project": "moments-of-love",
+     "title": "Moments of Love",
+     "titleZh": "梅好時刻",
+     "type": "Poster Design",
+     "year": "2024",
+     "thumb": "images/work/moments-of-love/digital-stamp-thumb.webp",
+     "src": "images/work/moments-of-love/digital-stamp.webp",
+     "w": 900,
+     "h": 352,
+     "label": "Illustrations for the exhibition's digital stamp rally, featuring the theme of love confessions.",
+     "labelZh": "展覽數位集章活動的插畫，主題是告白。",
+     "anchor": "digital-stamp-rally"
+    },
+    {
+     "project": "single-dog",
+     "title": "The Single Dogs",
+     "titleZh": "單身狗們",
+     "type": "Illustrated Book",
+     "year": "2021",
+     "thumb": "images/work/single-dog/sing-book-illustrations-07-thumb.webp",
+     "src": "images/work/single-dog/sing-book-illustrations-07.webp",
+     "w": 898,
+     "h": 900,
+     "label": "Matchmaker Shiba Inu, a dog version of Yue Lao, the deity of romantic relationships.",
+     "labelZh": "月老柴犬：狗狗版的月老，掌管姻緣的神明。",
+     "anchor": "characters-charms"
+    }
+   ]
+  },
+  {
+   "slug": "packaging",
+   "name": "Packaging & Merchandise",
+   "nameZh": "包裝與周邊商品",
+   "items": [
+    {
+     "project": "cats-in-competition",
+     "title": "Cats in Competition",
+     "titleZh": "運動貓貓",
+     "type": "Character Design",
+     "year": "",
+     "thumb": "images/work/cats-in-competition/brand-collaborations1-thumb.webp",
+     "src": "images/work/cats-in-competition/brand-collaborations1.webp",
+     "w": 900,
+     "h": 599,
+     "label": "This design is archived in the Taiwan Cultural Memory Bank.",
+     "labelZh": "這件設計已收錄於國家文化記憶庫。",
+     "anchor": "brand-collaborations-tzushufang-bookstore"
+    },
+    {
+     "project": "cats-in-competition",
+     "title": "Cats in Competition",
+     "titleZh": "運動貓貓",
+     "type": "Character Design",
+     "year": "",
+     "thumb": "images/work/cats-in-competition/brand-collaborations2-thumb.webp",
+     "src": "images/work/cats-in-competition/brand-collaborations2.webp",
+     "w": 900,
+     "h": 447,
+     "label": "Brand Collaborations | 慢慢挑pianopick",
+     "labelZh": "品牌聯名｜慢慢挑 pianopick",
+     "anchor": "brand-collaborations-pianopick"
+    },
+    {
+     "project": "cats-in-competition",
+     "title": "Cats in Competition",
+     "titleZh": "運動貓貓",
+     "type": "Character Design",
+     "year": "",
+     "thumb": "images/work/cats-in-competition/brand-collaborations5-thumb.webp",
+     "src": "images/work/cats-in-competition/brand-collaborations5.webp",
+     "w": 900,
+     "h": 720,
+     "label": "Brand Collaborations | devilcase phone case",
+     "labelZh": "品牌聯名｜惡魔手機殼 DEVILCASE",
+     "anchor": "brand-collaborations-devilcase-phone-case"
+    },
+    {
+     "project": "taoyuan-design-cool",
+     "title": "Taoyuan Design Cool – Gift Design",
+     "titleZh": "桃園設計庫伴手禮",
+     "type": "Packaging & Gifts",
+     "year": "2023",
+     "thumb": "images/work/taoyuan-design-cool/final-products-thumb.webp",
+     "src": "images/work/taoyuan-design-cool/final-products.webp",
+     "w": 900,
+     "h": 596,
+     "label": "Final Products",
+     "labelZh": "成品",
+     "anchor": "final-products"
+    },
+    {
+     "project": "gift-yangmei",
+     "title": "Yangmei Principal Cat – Souvenir & Gift Design",
+     "titleZh": "揚眉貓校長禮品設計",
+     "type": "Character IP",
+     "year": "",
+     "thumb": "images/work/gift-yangmei/new-year-gift-box-01-thumb.webp",
+     "src": "images/work/gift-yangmei/new-year-gift-box-01.webp",
+     "w": 820,
+     "h": 900,
+     "label": "Lunar New Year Gift Box",
+     "labelZh": "新年禮盒",
+     "anchor": "lunar-new-year-gift-box"
+    },
+    {
+     "project": "moments-of-love",
+     "title": "Moments of Love",
+     "titleZh": "梅好時刻",
+     "type": "Poster Design",
+     "year": "2024",
+     "thumb": "images/work/moments-of-love/keychain-thumb.webp",
+     "src": "images/work/moments-of-love/keychain.webp",
+     "w": 900,
+     "h": 675,
+     "label": "Exhibition Keychain Design",
+     "labelZh": "展覽鑰匙圈設計",
+     "anchor": "exhibition-keychain-design"
+    },
+    {
+     "project": "single-dog",
+     "title": "The Single Dogs",
+     "titleZh": "單身狗們",
+     "type": "Illustrated Book",
+     "year": "2021",
+     "thumb": "images/work/single-dog/sing-book-illustrations-08-thumb.webp",
+     "src": "images/work/single-dog/sing-book-illustrations-08.webp",
+     "w": 900,
+     "h": 900,
+     "label": "Find-Your-Match Charm, an omamori featuring the Matchmaker Shiba Inu.",
+     "labelZh": "姻緣御守，上面是月老柴犬。",
+     "anchor": "characters-charms"
+    }
+   ]
+  },
+  {
+   "slug": "exhibitions",
+   "name": "Exhibitions & Graphic Design",
+   "nameZh": "展覽與平面設計",
+   "items": [
+    {
+     "project": "eat-well-yangmei",
+     "title": "Eat Well in Yangmei",
+     "titleZh": "食在梅好",
+     "type": "Character IP",
+     "year": "2024",
+     "thumb": "images/work/eat-well-yangmei/key-visual-poster-thumb.webp",
+     "src": "images/work/eat-well-yangmei/key-visual-poster.webp",
+     "w": 633,
+     "h": 900,
+     "label": "The key visual design centers around a round dining table, surrounded by little animals sitting together. In Taiwan culture, gathering around a round table to share a meal symbolizes family reunion, togetherness, and happiness.",
+     "labelZh": "主視覺以一張圓桌為中心，小動物們圍坐在一起。在臺灣文化裡，圍著圓桌一起吃飯，象徵團圓、相聚與幸福。",
+     "anchor": "key-visual"
+    },
+    {
+     "project": "moments-of-love",
+     "title": "Moments of Love",
+     "titleZh": "梅好時刻",
+     "type": "Poster Design",
+     "year": "2024",
+     "thumb": "images/work/moments-of-love/key-visual-01-thumb.webp",
+     "src": "images/work/moments-of-love/key-visual-01.webp",
+     "w": 632,
+     "h": 900,
+     "label": "A poster design for an exhibition celebrating love, combining the imagery of bayberries with the traditional Chinese character for “love” (愛) to create a visual connection to the exhibition theme.",
+     "labelZh": "愛情主題展覽的海報，把楊梅（水果）的意象和傳統的「愛」字結合在一起，呼應展覽主題。",
+     "anchor": "key-visual-poster"
+    }
+   ]
+  },
+  {
+   "slug": "books",
+   "name": "Books & Publishing",
+   "nameZh": "書籍與出版",
+   "items": [
+    {
+     "project": "red-dragon-fruit",
+     "title": "The Metamorphosis of the Little Red Dragon Fruit",
+     "titleZh": "小仙紅龍果變形記",
+     "type": "Books & Publishing",
+     "year": "2024",
+     "thumb": "images/work/red-dragon-fruit/cover-illustration-thumb.webp",
+     "src": "images/work/red-dragon-fruit/cover-illustration.webp",
+     "w": 900,
+     "h": 604,
+     "label": "Cover Illustration",
+     "labelZh": "封面插畫",
+     "anchor": "cover-illustration"
+    },
+    {
+     "project": "textbook-illustration",
+     "title": "Educational Textbook Illustration",
+     "titleZh": "課本插畫",
+     "type": "Books & Publishing",
+     "year": "",
+     "thumb": "images/work/textbook-illustration/senior-high-school-01-thumb.webp",
+     "src": "images/work/textbook-illustration/senior-high-school-01.webp",
+     "w": 663,
+     "h": 900,
+     "label": "Senior High School Textbooks | 龍騰文化",
+     "labelZh": "高中課本｜龍騰文化",
+     "anchor": "senior-high-school-textbooks"
+    },
+    {
+     "project": "single-dog",
+     "title": "The Single Dogs",
+     "titleZh": "單身狗們",
+     "type": "Illustrated Book",
+     "year": "2021",
+     "thumb": "images/work/single-dog/sing-book-cover-thumb.webp",
+     "src": "images/work/single-dog/sing-book-cover.webp",
+     "w": 900,
+     "h": 636,
+     "label": "The Single Dogs, an illustrated book for single readers.",
+     "labelZh": "《單身狗們》，一本寫給單身者的圖文書。",
+     "anchor": "the-cover"
+    }
+   ]
+  },
+  {
+   "slug": "storytelling",
+   "name": "Storytelling",
+   "nameZh": "故事創作",
+   "items": [
+    {
+     "project": "single-dog",
+     "title": "The Single Dogs",
+     "titleZh": "單身狗們",
+     "type": "Illustrated Book",
+     "year": "2021",
+     "thumb": "images/work/single-dog/sing-book-illustrations-03-thumb.webp",
+     "src": "images/work/single-dog/sing-book-illustrations-03.webp",
+     "w": 900,
+     "h": 506,
+     "label": "Story Illustrations",
+     "labelZh": "故事插畫",
+     "anchor": "story-illustrations"
+    },
+    {
+     "project": "single-dog",
+     "title": "The Single Dogs",
+     "titleZh": "單身狗們",
+     "type": "Illustrated Book",
+     "year": "2021",
+     "thumb": "images/work/single-dog/sing-book-illustrations-04-thumb.webp",
+     "src": "images/work/single-dog/sing-book-illustrations-04.webp",
+     "w": 900,
+     "h": 506,
+     "label": "Story Illustrations",
+     "labelZh": "故事插畫",
+     "anchor": "story-illustrations"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "eat-well-yangmei",
+   "title": "Eat Well in Yangmei",
+   "titleZh": "食在梅好",
+   "types": [
+    "Character IP",
+    "Mascot Design",
+    "Exhibition Graphics",
+    "Event Promotion"
+   ],
+   "typesZh": [
+    "角色 IP",
+    "吉祥物設計",
+    "展覽視覺",
+    "活動宣傳"
+   ],
+   "clientZh": [
+    "楊梅故事園區"
+   ],
+   "roleZh": "全案設計",
+   "summaryZh": [
+    "楊梅故事園區的飲食主題展。我負責主視覺海報與社群圖、整個展覽的視覺設計與插畫,提出展示的想法,並和團隊一起佈展。",
+    "這個展覽介紹楊梅在地從事飲食相關工作的人，包括傳統市場的雜貨店老闆、在地傳統食品的製作者，以及製油業者。"
+   ],
+   "type": "Character IP",
+   "year": "2024",
+   "client": [
+    "Yangmei Story Park"
+   ],
+   "role": "Sole designer",
+   "partners": [],
+   "creditsZh": [
+    "指導單位｜桃園市政府、桃園市議會",
+    "主辦單位｜桃園市政府文化局",
+    "執行單位｜時時文創有限公司",
+    "協辦單位｜桃園市立圖書館"
+   ],
+   "summary": [
+    "A food-themed exhibition at Yangmei Story Park. I created the key visual, social graphics, and all exhibition graphics and illustrations, shaped the display concept, and helped install it with the team.",
+    "This exhibition introduces local people in Yangmei who are involved in the food industry, including grocery store owners at traditional markets, makers of local traditional foods, and oil producers."
+   ],
+   "order": 1.0,
+   "sections": [
+    {
+     "name": "Key Visual",
+     "nameZh": "主視覺",
+     "anchor": "key-visual",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/eat-well-yangmei/key-visual-poster.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/key-visual-poster-thumb.webp",
+         "w": 1407,
+         "h": 2000,
+         "caption": "The key visual design centers around a round dining table, surrounded by little animals sitting together. In Taiwan culture, gathering around a round table to share a meal symbolizes family reunion, togetherness, and happiness.",
+         "captionZh": "主視覺以一張圓桌為中心，小動物們圍坐在一起。在臺灣文化裡，圍著圓桌一起吃飯，象徵團圓、相聚與幸福。",
+         "order": 1.0,
+         "column": "",
+         "anchor": "key-visual"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Campaign Design",
+     "nameZh": "宣傳設計",
+     "anchor": "campaign-design",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/eat-well-yangmei/key-visual-social-set1.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/key-visual-social-set1-thumb.webp",
+         "w": 2000,
+         "h": 1000,
+         "caption": "",
+         "captionZh": "",
+         "order": 2.0,
+         "column": "",
+         "anchor": "campaign-design"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/eat-well-yangmei/key-visual-social-set2.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/key-visual-social-set2-thumb.webp",
+         "w": 2000,
+         "h": 2000,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "campaign-design"
+        },
+        {
+         "src": "images/work/eat-well-yangmei/key-visual-social-set3.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/key-visual-social-set3-thumb.webp",
+         "w": 2000,
+         "h": 2000,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "campaign-design"
+        },
+        {
+         "src": "images/work/eat-well-yangmei/key-visual-social-set4.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/key-visual-social-set4-thumb.webp",
+         "w": 2000,
+         "h": 2000,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "campaign-design"
+        },
+        {
+         "src": "images/work/eat-well-yangmei/key-visual-social-set5.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/key-visual-social-set5-thumb.webp",
+         "w": 2000,
+         "h": 2000,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "campaign-design"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Visual Elements",
+     "nameZh": "視覺元素",
+     "anchor": "visual-elements",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/eat-well-yangmei/element-cats-table.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/element-cats-table-thumb.webp",
+         "w": 1979,
+         "h": 2000,
+         "caption": "",
+         "captionZh": "",
+         "order": 4.0,
+         "column": "",
+         "anchor": "visual-elements"
+        },
+        {
+         "src": "images/work/eat-well-yangmei/element-market-dishes.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/element-market-dishes-thumb.webp",
+         "w": 2000,
+         "h": 1987,
+         "caption": "",
+         "captionZh": "",
+         "order": 4.0,
+         "column": "",
+         "anchor": "visual-elements"
+        },
+        {
+         "src": "images/work/eat-well-yangmei/element-market-bag.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/element-market-bag-thumb.webp",
+         "w": 2000,
+         "h": 1850,
+         "caption": "",
+         "captionZh": "",
+         "order": 4.0,
+         "column": "",
+         "anchor": "visual-elements"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Exhibition Space",
+     "nameZh": "展場空間",
+     "anchor": "exhibition-space",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/eat-well-yangmei/exhibition-space-01.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/exhibition-space-01-thumb.webp",
+         "w": 2000,
+         "h": 1500,
+         "caption": "Main exhibition wall",
+         "captionZh": "展場主牆",
+         "order": 5.0,
+         "column": "",
+         "anchor": "exhibition-space"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/eat-well-yangmei/exhibition-space-02.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/exhibition-space-02-thumb.webp",
+         "w": 2000,
+         "h": 1500,
+         "caption": "Shop stories and vintage objects",
+         "captionZh": "展區:老店故事與老物件",
+         "order": 6.0,
+         "column": "",
+         "anchor": "exhibition-space"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Signage & Illustrations",
+     "nameZh": "展示牌與插畫",
+     "anchor": "signage-illustrations",
+     "rows": [
+      {
+       "type": "columns",
+       "left": [
+        {
+         "src": "images/work/eat-well-yangmei/signage-boards-01.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/signage-boards-01-thumb.webp",
+         "w": 2000,
+         "h": 1108,
+         "caption": "Information panels",
+         "captionZh": "展示說明牌",
+         "order": 7.0,
+         "column": "left",
+         "anchor": "signage-illustrations"
+        },
+        {
+         "src": "images/work/eat-well-yangmei/signage-boards-02.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/signage-boards-02-thumb.webp",
+         "w": 2000,
+         "h": 1122,
+         "caption": "",
+         "captionZh": "",
+         "order": 7.0,
+         "column": "left",
+         "anchor": "signage-illustrations"
+        },
+        {
+         "src": "images/work/eat-well-yangmei/signage-boards-03.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/signage-boards-03-thumb.webp",
+         "w": 2000,
+         "h": 796,
+         "caption": "",
+         "captionZh": "",
+         "order": 7.0,
+         "column": "left",
+         "anchor": "signage-illustrations"
+        }
+       ],
+       "right": [
+        {
+         "src": "images/work/eat-well-yangmei/illustration-cart-man.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/illustration-cart-man-thumb.webp",
+         "w": 1883,
+         "h": 1862,
+         "caption": "Hand-drawn lines for a casual, everyday feel",
+         "captionZh": "手繪線條,日常的輕鬆感",
+         "order": 7.0,
+         "column": "right",
+         "anchor": "signage-illustrations"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Exhibition Details",
+     "nameZh": "展場細節",
+     "anchor": "exhibition-details",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/eat-well-yangmei/exhibition-space-03.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/exhibition-space-03-thumb.webp",
+         "w": 1477,
+         "h": 1108,
+         "caption": "",
+         "captionZh": "",
+         "order": 8.0,
+         "column": "",
+         "anchor": "exhibition-details"
+        },
+        {
+         "src": "images/work/eat-well-yangmei/exhibition-space-04.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/exhibition-space-04-thumb.webp",
+         "w": 1500,
+         "h": 2000,
+         "caption": "",
+         "captionZh": "",
+         "order": 8.0,
+         "column": "",
+         "anchor": "exhibition-details"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/eat-well-yangmei/exhibition-space-05.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/exhibition-space-05-thumb.webp",
+         "w": 1500,
+         "h": 2000,
+         "caption": "",
+         "captionZh": "",
+         "order": 9.0,
+         "column": "",
+         "anchor": "exhibition-details"
+        },
+        {
+         "src": "images/work/eat-well-yangmei/exhibition-space-06.webp",
+         "still": "",
+         "thumb": "images/work/eat-well-yangmei/exhibition-space-06-thumb.webp",
+         "w": 2000,
+         "h": 1500,
+         "caption": "",
+         "captionZh": "",
+         "order": 9.0,
+         "column": "",
+         "anchor": "exhibition-details"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red-dragon-fruit",
+   "title": "The Metamorphosis of the Little Red Dragon Fruit",
+   "titleZh": "小仙紅龍果變形記",
+   "types": [
+    "Books & Publishing"
+   ],
+   "typesZh": [
+    "書籍出版"
+   ],
+   "clientZh": [
+    "木蘭文化"
+   ],
+   "roleZh": "插畫",
+   "summaryZh": [
+    "這本書帶孩子認識臺灣的水果。故事從一個愛吃紅龍果的小女孩開始，她發現自己竟然變成了一顆紅龍果。在紅龍果的世界裡，她認識了不同品種的紅龍果、常見的病蟲害、紅龍果園的環境，還有各種享用紅龍果的方法。"
+   ],
+   "type": "Books & Publishing",
+   "year": "2024",
+   "client": [
+    "MULAN 木蘭文化"
+   ],
+   "role": "Illustrator",
+   "partners": [
+    "Supervised by: Agriculture and Food Agency, Ministry of Agriculture",
+    "Published by: Rural Development Foundation"
+   ],
+   "creditsZh": [
+    "文｜張文柔",
+    "圖｜灰塵魚",
+    "指導單位｜農業部農糧署",
+    "出版單位｜財團法人農村發展基金會",
+    "企劃執行｜木蘭文化事業有限公司",
+    "出版日期｜2024年12月",
+    "ISBN｜978-626-98077-3-4"
+   ],
+   "summary": [
+    "The purpose of this book is to introduce children to the fruits of Taiwan. The story begins when a little girl who loves dragon fruit discovers that she has turned into one herself. In the world of dragon fruit, she learns about different varieties of dragon fruit, common pests, dragon fruit farm environments, and different ways to enjoy the fruit."
+   ],
+   "order": 2.0,
+   "sections": [
+    {
+     "name": "Cover Illustration",
+     "nameZh": "封面插畫",
+     "anchor": "cover-illustration",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/red-dragon-fruit/cover-illustration.webp",
+         "still": "",
+         "thumb": "images/work/red-dragon-fruit/cover-illustration-thumb.webp",
+         "w": 1400,
+         "h": 940,
+         "caption": "",
+         "captionZh": "",
+         "order": 1.0,
+         "column": "",
+         "anchor": "cover-illustration"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Character Design",
+     "nameZh": "角色設計",
+     "anchor": "character-design",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/red-dragon-fruit/character-design.webp",
+         "still": "",
+         "thumb": "images/work/red-dragon-fruit/character-design-thumb.webp",
+         "w": 1832,
+         "h": 552,
+         "caption": "",
+         "captionZh": "",
+         "order": 2.0,
+         "column": "",
+         "anchor": "character-design"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Interior Illustrations",
+     "nameZh": "內頁插畫",
+     "anchor": "interior-illustrations",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/red-dragon-fruit/Interior-illustration-01.webp",
+         "still": "",
+         "thumb": "images/work/red-dragon-fruit/Interior-illustration-01-thumb.webp",
+         "w": 2000,
+         "h": 1420,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "interior-illustrations"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/red-dragon-fruit/Interior-illustration-02.webp",
+         "still": "",
+         "thumb": "images/work/red-dragon-fruit/Interior-illustration-02-thumb.webp",
+         "w": 2000,
+         "h": 1423,
+         "caption": "",
+         "captionZh": "",
+         "order": 4.0,
+         "column": "",
+         "anchor": "interior-illustrations"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/red-dragon-fruit/Interior-illustration-03.webp",
+         "still": "",
+         "thumb": "images/work/red-dragon-fruit/Interior-illustration-03-thumb.webp",
+         "w": 2000,
+         "h": 1423,
+         "caption": "",
+         "captionZh": "",
+         "order": 5.0,
+         "column": "",
+         "anchor": "interior-illustrations"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/red-dragon-fruit/Interior-illustration-04.webp",
+         "still": "",
+         "thumb": "images/work/red-dragon-fruit/Interior-illustration-04-thumb.webp",
+         "w": 2000,
+         "h": 1423,
+         "caption": "",
+         "captionZh": "",
+         "order": 6.0,
+         "column": "",
+         "anchor": "interior-illustrations"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cats-in-competition",
+   "title": "Cats in Competition",
+   "titleZh": "運動貓貓",
+   "types": [
+    "Character Design",
+    "Brand Collaborations",
+    "Merchandise & Pattern Design",
+    "Commissioned Illustration"
+   ],
+   "typesZh": [
+    "角色設計",
+    "品牌聯名",
+    "周邊商品與圖樣設計",
+    "委託插畫"
+   ],
+   "clientZh": [],
+   "roleZh": "",
+   "summaryZh": [
+    "我從 2012 年開始插畫創作，大多和出版社合作繪本、雜誌與兒童刊物。",
+    "其中一個系列成了重要的里程碑：以奧運為靈感的貓咪動畫，觀看次數超過 240 萬。這也為我打開了新的大門，現在我也為各種客戶做角色設計、包裝、海報和展覽視覺。"
+   ],
+   "type": "Character Design",
+   "year": "",
+   "client": [],
+   "role": "",
+   "partners": [],
+   "creditsZh": [],
+   "summary": [
+    "I began my illustration journey in 2012, mostly working with publishers on picture books, magazines, and children's publications.",
+    "One series became a milestone: my Olympics‑inspired cat animation has over 2.4 million views. That moment opened new doors, and I now also work on character design, packaging, posters, and exhibition visuals for a variety of clients."
+   ],
+   "order": 3.0,
+   "sections": [
+    {
+     "name": "Cats Take on Sports",
+     "nameZh": "運動貓貓",
+     "anchor": "cats-take-on-sports",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/cats-in-competition/main-illustration.webp",
+         "still": "",
+         "thumb": "images/work/cats-in-competition/main-illustration-thumb.webp",
+         "w": 2000,
+         "h": 1333,
+         "caption": "",
+         "captionZh": "",
+         "order": 1.0,
+         "column": "",
+         "anchor": "cats-take-on-sports"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Brand Collaborations | 梓書房Tzushufang Bookstore",
+     "nameZh": "品牌聯名｜梓書房",
+     "anchor": "brand-collaborations-tzushufang-bookstore",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/cats-in-competition/brand-collaborations1.webp",
+         "still": "",
+         "thumb": "images/work/cats-in-competition/brand-collaborations1-thumb.webp",
+         "w": 2000,
+         "h": 1331,
+         "caption": "This design is archived in the Taiwan Cultural Memory Bank.",
+         "captionZh": "這件設計已收錄於國家文化記憶庫。",
+         "order": 2.0,
+         "column": "",
+         "anchor": "brand-collaborations-tzushufang-bookstore"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Brand Collaborations | 慢慢挑pianopick",
+     "nameZh": "品牌聯名｜慢慢挑 pianopick",
+     "anchor": "brand-collaborations-pianopick",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/cats-in-competition/brand-collaborations2.webp",
+         "still": "",
+         "thumb": "images/work/cats-in-competition/brand-collaborations2-thumb.webp",
+         "w": 2000,
+         "h": 993,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "brand-collaborations-pianopick"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/cats-in-competition/brand-collaborations3.webp",
+         "still": "",
+         "thumb": "images/work/cats-in-competition/brand-collaborations3-thumb.webp",
+         "w": 2000,
+         "h": 1116,
+         "caption": "",
+         "captionZh": "",
+         "order": 4.0,
+         "column": "",
+         "anchor": "brand-collaborations-pianopick"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Cats Playing Badminton",
+     "nameZh": "打羽毛球的貓",
+     "anchor": "cats-playing-badminton",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/cats-in-competition/main-illustration2.webp",
+         "still": "",
+         "thumb": "images/work/cats-in-competition/main-illustration2-thumb.webp",
+         "w": 2000,
+         "h": 2000,
+         "caption": "This is a short animation series, with one of the animations reaching over 2.4 million views on Instagram.",
+         "captionZh": "這是一系列短動畫，其中一支在 Instagram 上的觀看次數超過 240 萬。",
+         "order": 5.0,
+         "column": "",
+         "anchor": "cats-playing-badminton"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Brand Collaborations | 慢慢挑pianopick",
+     "nameZh": "品牌聯名｜慢慢挑 pianopick",
+     "anchor": "brand-collaborations-pianopick-2",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/cats-in-competition/brand-collaborations4.webp",
+         "still": "",
+         "thumb": "images/work/cats-in-competition/brand-collaborations4-thumb.webp",
+         "w": 2000,
+         "h": 1001,
+         "caption": "",
+         "captionZh": "",
+         "order": 6.0,
+         "column": "",
+         "anchor": "brand-collaborations-pianopick-2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Commissioned Artwork",
+     "nameZh": "委託插畫",
+     "anchor": "commissioned-artwork",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/cats-in-competition/commissioned-artwork.webp",
+         "still": "",
+         "thumb": "images/work/cats-in-competition/commissioned-artwork-thumb.webp",
+         "w": 1532,
+         "h": 2000,
+         "caption": "Commissioned by the Taoyuan City Government Secretariat to create a cat illustration inspired by Taoyuan's local culture. Featuring a cat as a baseball catcher, the artwork celebrates the city's enthusiasm for baseball.",
+         "captionZh": "受桃園市政府秘書處委託，以桃園在地文化為靈感繪製貓咪插畫。畫中的貓咪擔任棒球捕手，表現這座城市對棒球的熱情。",
+         "order": 7.0,
+         "column": "",
+         "anchor": "commissioned-artwork"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Brand Collaborations | devilcase phone case",
+     "nameZh": "品牌聯名｜惡魔手機殼 DEVILCASE",
+     "anchor": "brand-collaborations-devilcase-phone-case",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/cats-in-competition/brand-collaborations5.webp",
+         "still": "",
+         "thumb": "images/work/cats-in-competition/brand-collaborations5-thumb.webp",
+         "w": 960,
+         "h": 768,
+         "caption": "",
+         "captionZh": "",
+         "order": 8.0,
+         "column": "",
+         "anchor": "brand-collaborations-devilcase-phone-case"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taoyuan-design-cool",
+   "title": "Taoyuan Design Cool – Gift Design",
+   "titleZh": "桃園設計庫伴手禮",
+   "types": [
+    "Packaging & Gifts"
+   ],
+   "typesZh": [
+    "包裝與伴手禮"
+   ],
+   "clientZh": [
+    "桃園市政府青年事務局"
+   ],
+   "roleZh": "",
+   "summaryZh": [
+    "這套伴手禮呈現桃園的特色，包括水蜜桃、埤塘、飛機、水庫，還有在地的人們。",
+    "角色代表年輕、中年與年長的不同世代，一起開心地向前走。"
+   ],
+   "type": "Packaging & Gifts",
+   "year": "2023",
+   "client": [
+    "Department of Youth Affairs, Taoyuan City Government"
+   ],
+   "role": "",
+   "partners": [],
+   "creditsZh": [],
+   "summary": [
+    "The gift designs highlight the distinctive features of Taoyuan, including peaches, irrigation ponds, airplanes, reservoirs, and local people.",
+    "The characters represent different generations—young, middle-aged, and older people—joyfully moving forward together."
+   ],
+   "order": 4.0,
+   "sections": [
+    {
+     "name": "Final Products",
+     "nameZh": "成品",
+     "anchor": "final-products",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/taoyuan-design-cool/hero.webp",
+         "still": "",
+         "thumb": "images/work/taoyuan-design-cool/hero-thumb.webp",
+         "w": 2000,
+         "h": 1325,
+         "caption": "",
+         "captionZh": "",
+         "order": 1.0,
+         "column": "",
+         "anchor": "final-products"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/taoyuan-design-cool/final-products.webp",
+         "still": "",
+         "thumb": "images/work/taoyuan-design-cool/final-products-thumb.webp",
+         "w": 2000,
+         "h": 1325,
+         "caption": "",
+         "captionZh": "",
+         "order": 2.0,
+         "column": "",
+         "anchor": "final-products"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Enamel Pin",
+     "nameZh": "徽章",
+     "anchor": "enamel-pin",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/taoyuan-design-cool/badge-mockups1.webp",
+         "still": "",
+         "thumb": "images/work/taoyuan-design-cool/badge-mockups1-thumb.webp",
+         "w": 664,
+         "h": 601,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "enamel-pin"
+        },
+        {
+         "src": "images/work/taoyuan-design-cool/badge-mockups2.webp",
+         "still": "",
+         "thumb": "images/work/taoyuan-design-cool/badge-mockups2-thumb.webp",
+         "w": 763,
+         "h": 715,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "enamel-pin"
+        },
+        {
+         "src": "images/work/taoyuan-design-cool/badge-mockups3.webp",
+         "still": "",
+         "thumb": "images/work/taoyuan-design-cool/badge-mockups3-thumb.webp",
+         "w": 725,
+         "h": 621,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "enamel-pin"
+        },
+        {
+         "src": "images/work/taoyuan-design-cool/badge-mockups4.webp",
+         "still": "",
+         "thumb": "images/work/taoyuan-design-cool/badge-mockups4-thumb.webp",
+         "w": 772,
+         "h": 572,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "enamel-pin"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Original Artwork",
+     "nameZh": "原始插畫",
+     "anchor": "original-artwork",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/taoyuan-design-cool/main.webp",
+         "still": "",
+         "thumb": "images/work/taoyuan-design-cool/main-thumb.webp",
+         "w": 1653,
+         "h": 1299,
+         "caption": "",
+         "captionZh": "",
+         "order": 4.0,
+         "column": "",
+         "anchor": "original-artwork"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "textbook-illustration",
+   "title": "Educational Textbook Illustration",
+   "titleZh": "課本插畫",
+   "types": [
+    "Books & Publishing"
+   ],
+   "typesZh": [
+    "書籍出版"
+   ],
+   "clientZh": [
+    "翰林出版社",
+    "龍騰文化"
+   ],
+   "roleZh": "插畫",
+   "summaryZh": [
+    "為國小、國中與高中的國語文課本繪製插畫。",
+    "依照不同年齡層，調整角色比例和畫風。描繪真實事物的插畫，畫面元素都忠實呈現它們實際的樣子。",
+    "每張構圖都配合課文安排，為文字留出清楚的空間。"
+   ],
+   "type": "Books & Publishing",
+   "year": "",
+   "client": [
+    "翰林出版社",
+    "龍騰文化"
+   ],
+   "role": "Illustrator",
+   "partners": [],
+   "creditsZh": [],
+   "summary": [
+    "Created illustrations for Chinese language arts textbooks across elementary, junior high, and senior high school levels.",
+    "Character proportions and visual styles were carefully adjusted to suit different age groups. For illustrations depicting real-world subjects, visual elements were designed to accurately reflect their real-life appearances.",
+    "Each composition was planned around the text, leaving clear space for the lesson."
+   ],
+   "order": 5.0,
+   "sections": [
+    {
+     "name": "Senior High School Textbooks | 龍騰文化",
+     "nameZh": "高中課本｜龍騰文化",
+     "anchor": "senior-high-school-textbooks",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/textbook-illustration/senior-high-school-01.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/senior-high-school-01-thumb.webp",
+         "w": 1473,
+         "h": 2000,
+         "caption": "",
+         "captionZh": "",
+         "order": 1.0,
+         "column": "",
+         "anchor": "senior-high-school-textbooks"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/textbook-illustration/senior-high-school-02.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/senior-high-school-02-thumb.webp",
+         "w": 1872,
+         "h": 1352,
+         "caption": "",
+         "captionZh": "",
+         "order": 2.0,
+         "column": "",
+         "anchor": "senior-high-school-textbooks"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Junior High School Textbooks | 翰林出版社",
+     "nameZh": "國中課本｜翰林出版社",
+     "anchor": "junior-high-school-textbooks",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/textbook-illustration/junior-high-school-02.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/junior-high-school-02-thumb.webp",
+         "w": 2000,
+         "h": 424,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "junior-high-school-textbooks"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/textbook-illustration/junior-high-school-03.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/junior-high-school-03-thumb.webp",
+         "w": 2000,
+         "h": 790,
+         "caption": "",
+         "captionZh": "",
+         "order": 4.0,
+         "column": "",
+         "anchor": "junior-high-school-textbooks"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/textbook-illustration/junior-high-school-04.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/junior-high-school-04-thumb.webp",
+         "w": 2000,
+         "h": 923,
+         "caption": "",
+         "captionZh": "",
+         "order": 5.0,
+         "column": "",
+         "anchor": "junior-high-school-textbooks"
+        },
+        {
+         "src": "images/work/textbook-illustration/junior-high-school-05.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/junior-high-school-05-thumb.webp",
+         "w": 2000,
+         "h": 1513,
+         "caption": "",
+         "captionZh": "",
+         "order": 5.0,
+         "column": "",
+         "anchor": "junior-high-school-textbooks"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/textbook-illustration/junior-high-school-06.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/junior-high-school-06-thumb.webp",
+         "w": 2000,
+         "h": 617,
+         "caption": "",
+         "captionZh": "",
+         "order": 6.0,
+         "column": "",
+         "anchor": "junior-high-school-textbooks"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/textbook-illustration/junior-high-school-07.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/junior-high-school-07-thumb.webp",
+         "w": 2000,
+         "h": 530,
+         "caption": "",
+         "captionZh": "",
+         "order": 7.0,
+         "column": "",
+         "anchor": "junior-high-school-textbooks"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Elementary School Textbooks | 翰林出版社",
+     "nameZh": "國小課本｜翰林出版社",
+     "anchor": "elementary-school-textbooks",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/textbook-illustration/elementary-school-01.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/elementary-school-01-thumb.webp",
+         "w": 2000,
+         "h": 1248,
+         "caption": "",
+         "captionZh": "",
+         "order": 8.0,
+         "column": "",
+         "anchor": "elementary-school-textbooks"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/textbook-illustration/elementary-school-02.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/elementary-school-02-thumb.webp",
+         "w": 2000,
+         "h": 1513,
+         "caption": "",
+         "captionZh": "",
+         "order": 9.0,
+         "column": "",
+         "anchor": "elementary-school-textbooks"
+        },
+        {
+         "src": "images/work/textbook-illustration/elementary-school-03.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/elementary-school-03-thumb.webp",
+         "w": 1326,
+         "h": 1622,
+         "caption": "",
+         "captionZh": "",
+         "order": 9.0,
+         "column": "",
+         "anchor": "elementary-school-textbooks"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/textbook-illustration/elementary-school-04.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/elementary-school-04-thumb.webp",
+         "w": 2000,
+         "h": 1248,
+         "caption": "",
+         "captionZh": "",
+         "order": 10.0,
+         "column": "",
+         "anchor": "elementary-school-textbooks"
+        },
+        {
+         "src": "images/work/textbook-illustration/elementary-school-05.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/elementary-school-05-thumb.webp",
+         "w": 2000,
+         "h": 1248,
+         "caption": "",
+         "captionZh": "",
+         "order": 10.0,
+         "column": "",
+         "anchor": "elementary-school-textbooks"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gift-yangmei",
+   "title": "Yangmei Principal Cat – Souvenir & Gift Design",
+   "titleZh": "揚眉貓校長禮品設計",
+   "types": [
+    "Character IP",
+    "Mascot Design",
+    "Packaging & Gifts",
+    "Merchandise"
+   ],
+   "typesZh": [
+    "角色 IP",
+    "吉祥物設計",
+    "包裝與伴手禮",
+    "周邊商品"
+   ],
+   "clientZh": [
+    "桃園市政府文化局",
+    "楊梅故事園區"
+   ],
+   "roleZh": "",
+   "summaryZh": [
+    "揚眉貓校長是桃園楊梅故事園區的官方吉祥物。",
+    "園區位於桃園市楊梅區。「楊梅」也可以寫成「揚眉」，所以貓校長有一對粗粗的眉毛。「校長」的稱號則來自園區的歷史：這裡曾是楊梅中學前校長張芳杰的故居。",
+    "園區致力於保存並分享楊梅的文化與歷史。"
+   ],
+   "type": "Character IP",
+   "year": "",
+   "client": [
+    "Department of Cultural Affairs, Taoyuan City Government",
+    "Yangmei Story Park"
+   ],
+   "role": "",
+   "partners": [],
+   "creditsZh": [],
+   "summary": [
+    "Yangmei Principal Cat is the official mascot of Yangmei Story Park in Taoyuan, Taiwan.",
+    "The park is in Yangmei, a district of Taoyuan. \"Yangmei\" can also be written 揚眉, meaning \"raised eyebrows,\" which inspired the cat's thick eyebrows. The title \"Principal\" comes from the park's history: it was once the home of Chang Fang-Chieh, a former principal of Yangmei Junior High School.",
+    "The park is dedicated to preserving and sharing the cultural heritage and history of Yangmei."
+   ],
+   "order": 6.0,
+   "sections": [
+    {
+     "name": "Yangmei Principal Cat",
+     "nameZh": "揚眉貓校長",
+     "anchor": "yangmei-principal-cat",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/gift-yangmei/principal-cat.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/principal-cat-thumb.webp",
+         "w": 1414,
+         "h": 1573,
+         "caption": "The official mascot of Yangmei Story Park.",
+         "captionZh": "楊梅故事園區的官方吉祥物。",
+         "order": 1.0,
+         "column": "",
+         "anchor": "yangmei-principal-cat"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Lunar New Year Gift Box",
+     "nameZh": "新年禮盒",
+     "anchor": "lunar-new-year-gift-box",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/gift-yangmei/new-year-gift-box-01.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/new-year-gift-box-01-thumb.webp",
+         "w": 1822,
+         "h": 2000,
+         "caption": "",
+         "captionZh": "",
+         "order": 2.0,
+         "column": "",
+         "anchor": "lunar-new-year-gift-box"
+        },
+        {
+         "src": "images/work/gift-yangmei/new-year-gift-box-02.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/new-year-gift-box-02-thumb.webp",
+         "w": 1822,
+         "h": 2000,
+         "caption": "",
+         "captionZh": "",
+         "order": 2.0,
+         "column": "",
+         "anchor": "lunar-new-year-gift-box"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/gift-yangmei/new-year-gift-box-03.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/new-year-gift-box-03-thumb.webp",
+         "w": 2000,
+         "h": 333,
+         "caption": "Inspired by the architecture of the former school building, the gift box takes the shape of a little house, featuring the cats celebrating Lunar New Year.",
+         "captionZh": "禮盒的靈感來自舊校舍建築，做成小房子的造型，畫上一起過新年的貓咪們。",
+         "order": 3.0,
+         "column": "",
+         "anchor": "lunar-new-year-gift-box"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Postcard Design",
+     "nameZh": "明信片設計",
+     "anchor": "postcard-design",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/gift-yangmei/postcard-01.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/postcard-01-thumb.webp",
+         "w": 2000,
+         "h": 934,
+         "caption": "",
+         "captionZh": "",
+         "order": 4.0,
+         "column": "",
+         "anchor": "postcard-design"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/gift-yangmei/postcard-02.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/postcard-02-thumb.webp",
+         "w": 2000,
+         "h": 1489,
+         "caption": "The central illustration is created using multi-color layering with rubber stamps.",
+         "captionZh": "中間的插畫是用橡皮章多色套印完成的。",
+         "order": 5.0,
+         "column": "",
+         "anchor": "postcard-design"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Enamel Pin Gift Set",
+     "nameZh": "徽章禮盒",
+     "anchor": "enamel-pin-gift-set",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/gift-yangmei/pin-gift-01.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/pin-gift-01-thumb.webp",
+         "w": 2000,
+         "h": 1325,
+         "caption": "",
+         "captionZh": "",
+         "order": 6.0,
+         "column": "",
+         "anchor": "enamel-pin-gift-set"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/gift-yangmei/pin-gift-02.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/pin-gift-02-thumb.webp",
+         "w": 2000,
+         "h": 1325,
+         "caption": "Inspired by the park, the gift set features a map-style presentation. The enamel pins depict the park's architecture, trees, and Yangmei Principal Cat.",
+         "captionZh": "禮盒以園區為靈感，用地圖的方式呈現。徽章畫的是園區的建築、樹木和揚眉貓校長。",
+         "order": 7.0,
+         "column": "",
+         "anchor": "enamel-pin-gift-set"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/gift-yangmei/pin-gift-03.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/pin-gift-03-thumb.webp",
+         "w": 1259,
+         "h": 779,
+         "caption": "",
+         "captionZh": "",
+         "order": 8.0,
+         "column": "",
+         "anchor": "enamel-pin-gift-set"
+        },
+        {
+         "src": "images/work/gift-yangmei/pin-gift-04.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/pin-gift-04-thumb.webp",
+         "w": 925,
+         "h": 883,
+         "caption": "",
+         "captionZh": "",
+         "order": 8.0,
+         "column": "",
+         "anchor": "enamel-pin-gift-set"
+        },
+        {
+         "src": "images/work/gift-yangmei/pin-gift-05.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/pin-gift-05-thumb.webp",
+         "w": 1096,
+         "h": 637,
+         "caption": "",
+         "captionZh": "",
+         "order": 8.0,
+         "column": "",
+         "anchor": "enamel-pin-gift-set"
+        },
+        {
+         "src": "images/work/gift-yangmei/pin-gift-06.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/pin-gift-06-thumb.webp",
+         "w": 1784,
+         "h": 1378,
+         "caption": "",
+         "captionZh": "",
+         "order": 8.0,
+         "column": "",
+         "anchor": "enamel-pin-gift-set"
+        },
+        {
+         "src": "images/work/gift-yangmei/pin-gift-07.webp",
+         "still": "",
+         "thumb": "images/work/gift-yangmei/pin-gift-07-thumb.webp",
+         "w": 1901,
+         "h": 1070,
+         "caption": "",
+         "captionZh": "",
+         "order": 8.0,
+         "column": "",
+         "anchor": "enamel-pin-gift-set"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moments-of-love",
+   "title": "Moments of Love",
+   "titleZh": "梅好時刻",
+   "types": [
+    "Poster Design",
+    "Merchandise",
+    "Character IP",
+    "Mascot Design"
+   ],
+   "typesZh": [
+    "海報設計",
+    "周邊商品",
+    "角色 IP",
+    "吉祥物設計"
+   ],
+   "clientZh": [
+    "楊梅故事園區"
+   ],
+   "roleZh": "",
+   "summaryZh": [
+    "《梅好時刻》是以愛情與浪漫為主題的展覽。我設計了展覽的主視覺海報和一系列紀念品，把展覽的視覺延伸到日常物件上，讓主題走進生活。"
+   ],
+   "type": "Poster Design",
+   "year": "2024",
+   "client": [
+    "Yangmei Story Park"
+   ],
+   "role": "",
+   "partners": [],
+   "creditsZh": [],
+   "summary": [
+    "Moments of Love is an exhibition centered on the theme of love and romance. I created the exhibition’s key visual poster and designed a series of souvenirs to extend the visual identity and bring the exhibition theme into everyday objects."
+   ],
+   "order": 7.0,
+   "sections": [
+    {
+     "name": "Key Visual Poster",
+     "nameZh": "主視覺海報",
+     "anchor": "key-visual-poster",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/moments-of-love/key-visual-01.webp",
+         "still": "",
+         "thumb": "images/work/moments-of-love/key-visual-01-thumb.webp",
+         "w": 1405,
+         "h": 2000,
+         "caption": "A poster design for an exhibition celebrating love, combining the imagery of bayberries with the traditional Chinese character for “love” (愛) to create a visual connection to the exhibition theme.",
+         "captionZh": "愛情主題展覽的海報，把楊梅（水果）的意象和傳統的「愛」字結合在一起，呼應展覽主題。",
+         "order": 1.0,
+         "column": "",
+         "anchor": "key-visual-poster"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/moments-of-love/key-visual-02.webp",
+         "still": "",
+         "thumb": "images/work/moments-of-love/key-visual-02-thumb.webp",
+         "w": 2000,
+         "h": 1500,
+         "caption": "On-site photo showing the poster displayed outside the exhibition space.",
+         "captionZh": "現場照片：海報展示在展場外。",
+         "order": 2.0,
+         "column": "",
+         "anchor": "key-visual-poster"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Exhibition Keychain Design",
+     "nameZh": "展覽鑰匙圈設計",
+     "anchor": "exhibition-keychain-design",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/moments-of-love/keychain.webp",
+         "still": "",
+         "thumb": "images/work/moments-of-love/keychain-thumb.webp",
+         "w": 2000,
+         "h": 1500,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "exhibition-keychain-design"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Digital Stamp Rally",
+     "nameZh": "數位集章活動",
+     "anchor": "digital-stamp-rally",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/moments-of-love/digital-stamp.webp",
+         "still": "",
+         "thumb": "images/work/moments-of-love/digital-stamp-thumb.webp",
+         "w": 2000,
+         "h": 781,
+         "caption": "Illustrations for the exhibition's digital stamp rally, featuring the theme of love confessions.",
+         "captionZh": "展覽數位集章活動的插畫，主題是告白。",
+         "order": 4.0,
+         "column": "",
+         "anchor": "digital-stamp-rally"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "single-dog",
+   "title": "The Single Dogs",
+   "titleZh": "單身狗們",
+   "types": [
+    "Illustrated Book",
+    "Character Design",
+    "Merchandise"
+   ],
+   "typesZh": [
+    "圖文書",
+    "角色設計",
+    "周邊商品"
+   ],
+   "clientZh": [],
+   "roleZh": "圖文創作",
+   "summaryZh": [
+    "《單身狗們》是我自己創作的圖文書，靈感來自身邊的單身朋友。",
+    "故事描繪他們尋找愛情時的心情起伏。每個角色最後都有溫暖的結局，成為更好的自己，書裡也給了一些溫柔的建議。",
+    "書中的角色也延伸成紙塑公仔和御守。"
+   ],
+   "type": "Illustrated Book",
+   "year": "2021",
+   "client": [],
+   "role": "Author & Illustrator",
+   "partners": [
+    "Self-published"
+   ],
+   "creditsZh": [
+    "圖・文｜灰塵魚",
+    "出版｜獨立出版",
+    "出版年份｜2021"
+   ],
+   "summary": [
+    "The Single Dogs is my own illustrated book, inspired by my single friends.",
+    "It follows their emotional ups and downs as they look for love. Each of them gets a warm ending and becomes a better version of themselves, with some gentle advice along the way.",
+    "Characters from the book also became papier-mâché figures and omamori charms."
+   ],
+   "order": 8.0,
+   "sections": [
+    {
+     "name": "The Cover",
+     "nameZh": "封面",
+     "anchor": "the-cover",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/single-dog/sing-book-cover.webp",
+         "still": "",
+         "thumb": "images/work/single-dog/sing-book-cover-thumb.webp",
+         "w": 1754,
+         "h": 1240,
+         "caption": "The Single Dogs, an illustrated book for single readers.",
+         "captionZh": "《單身狗們》，一本寫給單身者的圖文書。",
+         "order": 1.0,
+         "column": "",
+         "anchor": "the-cover"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Story Illustrations",
+     "nameZh": "故事插畫",
+     "anchor": "story-illustrations",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/single-dog/sing-book-illustrations-01.webp",
+         "still": "",
+         "thumb": "images/work/single-dog/sing-book-illustrations-01-thumb.webp",
+         "w": 1754,
+         "h": 1240,
+         "caption": "",
+         "captionZh": "",
+         "order": 2.0,
+         "column": "",
+         "anchor": "story-illustrations"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/single-dog/sing-book-illustrations-02.webp",
+         "still": "",
+         "thumb": "images/work/single-dog/sing-book-illustrations-02-thumb.webp",
+         "w": 1754,
+         "h": 1241,
+         "caption": "",
+         "captionZh": "",
+         "order": 3.0,
+         "column": "",
+         "anchor": "story-illustrations"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/single-dog/sing-book-illustrations-03.webp",
+         "still": "",
+         "thumb": "images/work/single-dog/sing-book-illustrations-03-thumb.webp",
+         "w": 1754,
+         "h": 987,
+         "caption": "",
+         "captionZh": "",
+         "order": 4.0,
+         "column": "",
+         "anchor": "story-illustrations"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/single-dog/sing-book-illustrations-04.webp",
+         "still": "",
+         "thumb": "images/work/single-dog/sing-book-illustrations-04-thumb.webp",
+         "w": 1754,
+         "h": 987,
+         "caption": "",
+         "captionZh": "",
+         "order": 5.0,
+         "column": "",
+         "anchor": "story-illustrations"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/single-dog/sing-book-illustrations-05.webp",
+         "still": "",
+         "thumb": "images/work/single-dog/sing-book-illustrations-05-thumb.webp",
+         "w": 1754,
+         "h": 987,
+         "caption": "",
+         "captionZh": "",
+         "order": 6.0,
+         "column": "",
+         "anchor": "story-illustrations"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/single-dog/sing-book-illustrations-06.webp",
+         "still": "",
+         "thumb": "images/work/single-dog/sing-book-illustrations-06-thumb.webp",
+         "w": 1754,
+         "h": 987,
+         "caption": "",
+         "captionZh": "",
+         "order": 7.0,
+         "column": "",
+         "anchor": "story-illustrations"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Characters & Charms",
+     "nameZh": "角色與御守",
+     "anchor": "characters-charms",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/single-dog/sing-book-illustrations-07.webp",
+         "still": "",
+         "thumb": "images/work/single-dog/sing-book-illustrations-07-thumb.webp",
+         "w": 1175,
+         "h": 1178,
+         "caption": "Matchmaker Shiba Inu, a dog version of Yue Lao, the deity of romantic relationships.",
+         "captionZh": "月老柴犬：狗狗版的月老，掌管姻緣的神明。",
+         "order": 8.0,
+         "column": "",
+         "anchor": "characters-charms"
+        },
+        {
+         "src": "images/work/single-dog/sing-book-illustrations-08.webp",
+         "still": "",
+         "thumb": "images/work/single-dog/sing-book-illustrations-08-thumb.webp",
+         "w": 1175,
+         "h": 1175,
+         "caption": "Find-Your-Match Charm, an omamori featuring the Matchmaker Shiba Inu.",
+         "captionZh": "姻緣御守，上面是月老柴犬。",
+         "order": 8.0,
+         "column": "",
+         "anchor": "characters-charms"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/single-dog/sing-book-illustrations-09.webp",
+         "still": "",
+         "thumb": "images/work/single-dog/sing-book-illustrations-09-thumb.webp",
+         "w": 1754,
+         "h": 1240,
+         "caption": "Papier-mâché figures inspired by the book.",
+         "captionZh": "以書中角色為靈感的紙塑公仔。",
+         "order": 9.0,
+         "column": "",
+         "anchor": "characters-charms"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

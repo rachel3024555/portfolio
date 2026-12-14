@@ -1,61 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Creative World</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/home.css">
-    <script>
-        document.addEventListener('contextmenu', function(e) {
-            if (e.target.tagName === 'IMG') {
-                e.preventDefault();
-            }
-        });
-        
-        document.addEventListener('keydown', function(e) {
-            // 禁用 Ctrl+S, Ctrl+U, Ctrl+Shift+I
-            if ((e.ctrlKey && e.keyCode == 83) || 
-                (e.ctrlKey && e.keyCode == 85) || 
-                (e.ctrlKey && e.shiftKey && e.keyCode == 73)) {
-                e.preventDefault();
-            }
-        });
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dustfish · Yi-Chen Lee, Illustrator</title>
+  <meta name="description" content="Yi-Chen Lee (Dustfish) is an illustrator and visual designer: characters and IP, packaging and merchandise, exhibitions, picture books and visual stories.">
+  <link rel="preload" href="fonts/zen-maru-gothic-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    // 先決定語言(網址 ?lang= → 上次的選擇 → 瀏覽器語言),避免畫面先閃英文
+    (function () {
+      var q = new URLSearchParams(location.search).get("lang"), s = null;
+      try { s = localStorage.getItem("lang"); } catch (e) {}
+      var nav = (navigator.languages || [navigator.language || ""]).join(",").toLowerCase();
+      var l = q === "zh" || q === "en" ? q : s === "zh" || s === "en" ? s : (/^zh/.test(nav) ? "zh" : "en");
+      document.documentElement.setAttribute("data-lang", l);
+      document.documentElement.lang = l === "zh" ? "zh-Hant" : "en";
+    })();
+  </script>
 </head>
 <body>
-    <header class="header">
-        <a href="index.html">
-            <img src="images/logo.png" alt="Site Logo" class="logo">
-        </a>
-    </header>
-
-    <nav class="nav">
-        <a href="index.html" class="nav-button">Home</a>
-        <a href="illustrations.html" class="nav-button">Illustrations</a>
-        <a href="design.html" class="nav-button">Design</a>
-        <a href="about.html" class="nav-button">About Me</a>
-    </nav>
-
-    <div class="carousel">
-        <div class="carousel-inner">
-            <img src="images/work1.jpg" alt="Featured Work 1" class="carousel-item">
-            <img src="images/work2.jpg" alt="Featured Work 2" class="carousel-item">
-            <img src="images/work3.jpg" alt="Featured Work 3" class="carousel-item">
-        </div>
-        <button class="carousel-button carousel-prev">←</button>
-        <button class="carousel-button carousel-next">→</button>
+  <aside class="column">
+    <div class="bar">
+      <a class="logo" href="index.html"><img src="images/logo.png" alt="Dustfish illustration" width="900" height="234"></a>
+      <div class="lang-switch" role="group" aria-label="Language 語言">
+        <button type="button" data-set-lang="en" lang="en">EN</button><span aria-hidden="true">/</span><button type="button" data-set-lang="zh" lang="zh-Hant">中文</button>
+      </div>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-menu">
+        <span class="menu-icon" aria-hidden="true"></span><span class="l-en">Menu</span><span class="l-zh">選單</span>
+      </button>
     </div>
+    <div class="menu" id="site-menu">
+      <nav aria-label="Categories"><ul class="nav"></ul></nav>
+      <div class="column-foot">
+        <a href="mailto:dustfishillustration@gmail.com">dustfishillustration@gmail.com</a><br>
+        <a href="https://www.linkedin.com/in/yi-chen-lee-9b37a62ba">LinkedIn</a> · <a href="https://www.instagram.com/dust_fish_/">Instagram</a>
+      </div>
+    </div>
+  </aside>
 
-    <footer class="footer">
-        <div class="social-links">
-            <a href="https://www.facebook.com/dustfishlee" class="social-button">Facebook</a>
-            <a href="https://www.instagram.com/dust_fish_/" class="social-button">Instagram</a>
-            <a href="mailto:dustfish0815@gmail.com" class="social-button">Email</a>
-        </div>
-        <p>&copy; 灰塵魚 Dust Fish. All rights reserved.</p>
-    </footer>
+  <main class="main">
+    <!-- 首頁開場:角色是各專案資料夾裡的 hero 圖 -->
+    <section class="stage" hidden>
+      <h1 class="stage-name"><span class="l-en">Yi-Chen Lee</span><span class="l-zh">灰塵魚</span></h1>
+      <p class="stage-role"><span class="l-en">Illustrator &amp; Visual Designer</span><span class="l-zh">插畫家・視覺設計師</span></p>
+      <!-- 亮點數字:文字直接在這裡改(英文、中文各一份),每行短一點才不會碰到右邊的角色 -->
+      <ul class="facts l-en">
+        <li><b>10+ years</b> in illustration and graphic design</li>
+        <li><b>35+ clients:</b> publishers, brands, government agencies</li>
+        <li><b>15 published books,</b> including children’s books</li>
+        <li><b>2.4M+ views</b> on an Olympics-inspired cat animation</li>
+      </ul>
+      <ul class="facts l-zh">
+        <li><b>10 年以上</b>插畫與平面設計經驗</li>
+        <li><b>35 個以上客戶：</b>出版社、品牌、政府機關</li>
+        <li><b>15 本出版書籍，</b>包括兒童繪本</li>
+        <li><b>240 萬次以上觀看：</b>奧運主題貓咪動畫</li>
+      </ul>
+    </section>
 
-    <script src="js/carousel.js"></script>
+    <!-- 第 4 個以後的 hero -->
+    <section class="more" aria-label="More projects" hidden></section>
+
+    <h1 class="visually-hidden page-heading">Work</h1>
+    <div class="plates"></div>
+  </main>
+
+  <script src="data/site.js"></script>
+  <script src="js/site.js"></script>
 </body>
-</html> 
+</html>
