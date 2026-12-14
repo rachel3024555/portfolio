@@ -288,7 +288,7 @@
      "w": 632,
      "h": 900,
      "label": "A poster design for an exhibition celebrating love, combining the imagery of bayberries with the traditional Chinese character for “love” (愛) to create a visual connection to the exhibition theme.",
-     "labelZh": "愛情主題展覽的海報，把楊梅（水果）的意象和傳統的「愛」字結合在一起，呼應展覽主題。",
+     "labelZh": "愛情主題展覽的海報，把楊梅（水果）的意象和「愛」字結合在一起，呼應展覽主題。",
      "anchor": "key-visual-poster"
     }
    ]
@@ -1304,7 +1304,7 @@
    "roleZh": "插畫",
    "summaryZh": [
     "為國小、國中與高中的國語文課本繪製插畫。",
-    "依照不同年齡層，調整角色比例和畫風。描繪真實事物的插畫，畫面元素都忠實呈現它們實際的樣子。",
+    "依照不同年齡層，調整角色比例和畫風。因課本以教育及知識傳授為目的，故繪製時會特別著重傳達正確的訊息，例如故事的背景為過去的時代時，所繪製之物件都要符合那個時代的樣子。",
     "每張構圖都配合課文安排，為文字留出清楚的空間。"
    ],
    "type": "Books & Publishing",
@@ -1318,7 +1318,7 @@
    "creditsZh": [],
    "summary": [
     "Created illustrations for Chinese language arts textbooks across elementary, junior high, and senior high school levels.",
-    "Character proportions and visual styles were carefully adjusted to suit different age groups. For illustrations depicting real-world subjects, visual elements were designed to accurately reflect their real-life appearances.",
+    "Character proportions and visual styles were carefully adjusted to suit different age groups. Because textbooks are made to teach, accuracy always came first. For example, when a story is set in the past, every object is drawn the way it looked in that era.",
     "Each composition was planned around the text, leaving clear space for the lesson."
    ],
    "order": 5.0,
@@ -1575,7 +1575,7 @@
    "roleZh": "",
    "summaryZh": [
     "揚眉貓校長是桃園楊梅故事園區的官方吉祥物。",
-    "園區位於桃園市楊梅區。「楊梅」也可以寫成「揚眉」，所以貓校長有一對粗粗的眉毛。「校長」的稱號則來自園區的歷史：這裡曾是楊梅中學前校長張芳杰的故居。",
+    "園區位於桃園市楊梅區。「楊梅」音似「揚眉」，所以貓校長有一對粗粗的眉毛。「校長」的稱號則來自園區的歷史：這裡曾是楊梅中學前校長張芳杰的故居。",
     "園區致力於保存並分享楊梅的文化與歷史。"
    ],
    "type": "Character IP",
@@ -1589,7 +1589,7 @@
    "creditsZh": [],
    "summary": [
     "Yangmei Principal Cat is the official mascot of Yangmei Story Park in Taoyuan, Taiwan.",
-    "The park is in Yangmei, a district of Taoyuan. \"Yangmei\" can also be written 揚眉, meaning \"raised eyebrows,\" which inspired the cat's thick eyebrows. The title \"Principal\" comes from the park's history: it was once the home of Chang Fang-Chieh, a former principal of Yangmei Junior High School.",
+    "The park is in Yangmei, a district of Taoyuan. \"Yangmei\" (楊梅) sounds like 揚眉, meaning \"raised eyebrows,\" which inspired the cat's thick eyebrows. The title \"Principal\" comes from the park's history: it was once the home of Chang Fang-Chieh, a former principal of Yangmei Junior High School.",
     "The park is dedicated to preserving and sharing the cultural heritage and history of Yangmei."
    ],
    "order": 6.0,
@@ -1702,8 +1702,8 @@
          "thumb": "images/work/gift-yangmei/postcard-02-thumb.webp",
          "w": 2000,
          "h": 1489,
-         "caption": "The central illustration is created using multi-color layering with rubber stamps.",
-         "captionZh": "中間的插畫是用橡皮章多色套印完成的。",
+         "caption": "The central illustration is left for visitors to finish themselves, layering colors with rubber stamps.",
+         "captionZh": "中間的插畫是要讓觀眾用印章多色套印完成。",
          "order": 5.0,
          "column": "",
          "anchor": "postcard-design"
@@ -1841,7 +1841,7 @@
    ],
    "roleZh": "",
    "summaryZh": [
-    "《梅好時刻》是以愛情與浪漫為主題的展覽。我設計了展覽的主視覺海報和一系列紀念品，把展覽的視覺延伸到日常物件上，讓主題走進生活。"
+    "《梅好時刻》是以愛情與浪漫為主題的展覽。我設計了展覽的主視覺海報和紀念品，把展覽的視覺延伸到日常物件上，讓主題走進生活。"
    ],
    "type": "Poster Design",
    "year": "2024",
@@ -1871,7 +1871,7 @@
          "w": 1405,
          "h": 2000,
          "caption": "A poster design for an exhibition celebrating love, combining the imagery of bayberries with the traditional Chinese character for “love” (愛) to create a visual connection to the exhibition theme.",
-         "captionZh": "愛情主題展覽的海報，把楊梅（水果）的意象和傳統的「愛」字結合在一起，呼應展覽主題。",
+         "captionZh": "愛情主題展覽的海報，把楊梅（水果）的意象和「愛」字結合在一起，呼應展覽主題。",
          "order": 1.0,
          "column": "",
          "anchor": "key-visual-poster"
