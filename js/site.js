@@ -157,9 +157,92 @@
         el("div", { class: "plate-img" }, [el("img", { src: it.thumb, alt: L(it.title, it.titleZh) + ": " + L(it.label, it.labelZh), loading: i > 5 ? "lazy" : "eager", width: it.w, height: it.h })]),
         el("div", { class: "plate-cap" }, [el("b", { text: L(it.title, it.titleZh) }), el("span", { text: it.year })])
       ]);
+      a.addEventListener("click", function (e) {
+        // 一般點擊:開大圖;按 Ctrl/⌘/中鍵 仍照連結開新分頁
+        if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        openLightbox(items, i, a);
+      });
       grid.appendChild(a);
     });
     if (animate) { void grid.offsetWidth; grid.classList.add("laying"); }
+  }
+
+  /* ---------- 大圖(lightbox):分類頁點縮圖先看大圖,下面再連到整個專案 ---------- */
+  var LB = null;
+  function openLightbox(items, index, opener) {
+    if (!LB) {
+      var arrow = function (d) {
+        return '<svg viewBox="0 0 16 12" aria-hidden="true"><path d="' + d + '" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      };
+      LB = { box: el("div", { class: "lightbox", role: "dialog", "aria-modal": "true", hidden: "" }) };
+      LB.img = el("img", { class: "lb-img", alt: "" });
+      LB.title = el("b");
+      LB.label = el("span", { class: "lb-label" });
+      LB.link = el("a", { class: "lb-link" });
+      LB.count = el("span", { class: "lb-count" });
+      LB.close = el("button", { class: "lb-close", type: "button", "aria-label": "Close" });
+      LB.close.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+      LB.prev = el("button", { class: "lb-nav lb-prev", type: "button", "aria-label": "Previous" });
+      LB.prev.innerHTML = arrow("M15 6H2M6.5 1.5 2 6l4.5 4.5");
+      LB.next = el("button", { class: "lb-nav lb-next", type: "button", "aria-label": "Next" });
+      LB.next.innerHTML = arrow("M1 6h13M9.5 1.5 14 6l-4.5 4.5");
+      LB.box.appendChild(el("figure", { class: "lb-stage" }, [LB.img]));
+      LB.box.appendChild(el("div", { class: "lb-cap" }, [
+        el("div", { class: "lb-text" }, [LB.title, LB.label]), LB.link]));
+      [LB.count, LB.close, LB.prev, LB.next].forEach(function (n) { LB.box.appendChild(n); });
+      document.body.appendChild(LB.box);
+
+      LB.close.addEventListener("click", closeLightbox);
+      LB.prev.addEventListener("click", function () { showLb(LB.i - 1); });
+      LB.next.addEventListener("click", function () { showLb(LB.i + 1); });
+      LB.box.addEventListener("click", function (e) {
+        if (e.target === LB.box || e.target.classList.contains("lb-stage")) closeLightbox();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (LB.box.hidden) return;
+        if (e.key === "Escape") closeLightbox();
+        else if (e.key === "ArrowLeft") showLb(LB.i - 1);
+        else if (e.key === "ArrowRight") showLb(LB.i + 1);
+      });
+      // 手機:左右滑動換圖
+      var sx = null, sy = 0;
+      LB.box.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+      LB.box.addEventListener("touchend", function (e) {
+        if (sx === null) return;
+        var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) showLb(LB.i + (dx < 0 ? 1 : -1));
+        sx = null;
+      });
+    }
+    LB.items = items;
+    LB.opener = opener;
+    showLb(index);
+    LB.box.hidden = false;
+    document.documentElement.classList.add("lb-open");
+    LB.close.focus();
+  }
+  function showLb(i) {
+    var n = LB.items.length;
+    LB.i = (i + n) % n;
+    var it = LB.items[LB.i];
+    LB.img.src = it.thumb;           // 先放縮圖,大圖載好再換
+    var big = new Image();
+    big.onload = function () { if (LB.items[LB.i] === it) LB.img.src = it.src; };
+    big.src = it.src;
+    LB.img.alt = L(it.title, it.titleZh) + ": " + L(it.label, it.labelZh);
+    LB.title.textContent = L(it.title, it.titleZh);
+    LB.label.textContent = [L(it.label, it.labelZh), it.year].filter(Boolean).join(" · ");
+    LB.link.textContent = LANG === "zh" ? "看完整專案 →" : "View full project →";
+    LB.link.href = "project.html?id=" + encodeURIComponent(it.project) + "&from=" + it.from;
+    LB.count.textContent = (LB.i + 1) + " / " + n;
+    LB.prev.hidden = LB.next.hidden = n < 2;
+  }
+  function closeLightbox() {
+    LB.box.hidden = true;
+    LB.img.removeAttribute("src");
+    document.documentElement.classList.remove("lb-open");
+    if (LB.opener) LB.opener.focus({ preventScroll: true });
   }
 
   /* ---------- 首頁開場:去背角色(專案資料夾裡的 hero 圖) ----------
