@@ -561,3 +561,24 @@ html.lb-open { overflow: hidden; }
   .lb-cap { flex-direction: column; gap: 10px; }
 }
 @media (prefers-reduced-motion: reduce) { .lightbox { animation: none; } }
+
+/* ---------- 手機頂端橫條:往下捲收起、往上捲出現;專案頁多一個返回箭頭 ---------- */
+.bar-back { display: none; }
+@media (max-width: 899px) {
+  .column { transition: transform 0.3s var(--ease-out); }
+  .column.bar-hidden { transform: translateY(-100%); }
+  .bar-back {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 36px; height: 44px; margin-left: -6px; color: var(--green-ink);
+  }
+  .bar-back svg { width: 18px; height: 14px; }
+  .bar-back:hover { color: var(--vermilion); }
+}
+@media (max-width: 899px) and (prefers-reduced-motion: reduce) {
+  .column { transition: none; }
+}
+
+/* 電腦版:大圖不蓋住左欄,logo 和分類隨時點得到 */
+@media (min-width: 900px) {
+  .lightbox { left: calc(var(--u) * 8 + 4px); padding-left: 64px; }
+}

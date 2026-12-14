@@ -64,6 +64,17 @@
   });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
 
+  /* 手機:往下捲時頂端橫條收起來,往上捲就出現(回首頁、返回隨時拿得到) */
+  var lastY = window.scrollY;
+  window.addEventListener("scroll", function () {
+    var col = document.querySelector(".column"), y = window.scrollY;
+    if (!col || !NARROW.matches) return;
+    if (Math.abs(y - lastY) < 6) return;
+    var hide = y > lastY && y > 120 && !col.classList.contains("open");
+    col.classList.toggle("bar-hidden", hide);
+    lastY = y;
+  }, { passive: true });
+
   /* ---------- 防右鍵存圖(只擋圖片) ---------- */
   document.addEventListener("contextmenu", function (e) {
     if (e.target.tagName === "IMG") e.preventDefault();
@@ -341,6 +352,7 @@
       e.preventDefault();
       var s = a.getAttribute("data-cat");
       setMenu(false);
+      if (LB && !LB.box.hidden) closeLightbox();
       if (NARROW.matches) window.scrollTo(0, 0);
       history.pushState({ cat: s }, "", a.getAttribute("href"));
       moveTail(s);
@@ -348,6 +360,7 @@
       setTitle(s);
     });
     window.addEventListener("popstate", function () {
+      if (LB && !LB.box.hidden) closeLightbox();
       var s = new URLSearchParams(location.search).get("cat") || "home";
       moveTail(s);
       renderPlates(s, true);
@@ -455,6 +468,14 @@
       var summary = el("div", { class: "project-summary" });
       L(p.summary, p.summaryZh).forEach(function (x) { summary.appendChild(el("p", { text: x })); });
       root.appendChild(back);
+      // 手機頂端橫條也放一個返回箭頭
+      var bar = document.querySelector(".bar"), old = bar && bar.querySelector(".bar-back");
+      if (old) old.remove();
+      if (bar) {
+        var bb = el("a", { class: "bar-back", href: back.getAttribute("href"), "aria-label": t("back").replace("← ", "") });
+        bb.innerHTML = '<svg viewBox="0 0 16 12" aria-hidden="true"><path d="M15 6H2M6.5 1.5 2 6l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+        bar.insertBefore(bb, bar.firstChild);
+      }
       root.appendChild(el("header", { class: "project-head" }, [title, meta, summary]));
 
       sectionsBox = el("div");
