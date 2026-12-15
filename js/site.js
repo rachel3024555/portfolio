@@ -10,12 +10,12 @@
      語言在 <head> 的小程式就先決定好了(data-lang)。這裡放介面文字。 */
   var LANG = document.documentElement.getAttribute("data-lang") === "zh" ? "zh" : "en";
   var UI = {
-    en: { site: "Dustfish · Yi-Chen Lee, Illustrator", short: "Dustfish · Yi-Chen Lee", work: "Work",
+    en: { site: "Dustfish 灰塵魚 · Yi-Chen Lee 李宜蓁, Illustrator", short: "Dustfish 灰塵魚 · Yi-Chen Lee", work: "Work",
           back: "← Back", notFound: "This project could not be found. ", backHome: "Back to home",
           meta: ["Discipline", "Client", "Year", "Role"], partners: "Partners", credits: "製作資訊",
           empty: ": new work is being added.", ask: "Looking for something specific? ", write: "Write to me",
           from: "Artwork from " },
-    zh: { site: "灰塵魚 Dustfish · 插畫家", short: "灰塵魚 Dustfish", work: "作品",
+    zh: { site: "灰塵魚 Dustfish · 李宜蓁 插畫家", short: "灰塵魚 Dustfish", work: "作品",
           back: "← 返回", notFound: "找不到這個作品。", backHome: "回首頁",
           meta: ["類型", "客戶", "年份", "負責項目"], partners: "合作單位", credits: "製作資訊",
           empty: "：新作品整理中。", ask: "想找特定的作品嗎？", write: "寫信給我",
