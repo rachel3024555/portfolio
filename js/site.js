@@ -118,6 +118,8 @@
       if (c.slug === current) a.setAttribute("aria-current", "page");
       list.appendChild(el("li", null, [a]));
     });
+    // 最後一項:回到房間開門頁(about.html)
+    list.appendChild(el("li", { class: "nav-about" }, [el("a", { href: "about.html", text: L("About me", "關於我") })]));
     var tail = el("span", { class: "fishtail", "aria-hidden": "true" });
     tail.innerHTML = '<svg viewBox="0 0 20 48" preserveAspectRatio="none"><path d="M0 12 H20 V36 L10 29 L0 36 Z" fill="#c8442f"/></svg>';
     list.appendChild(tail);
@@ -307,8 +309,8 @@
     }
     var rest = list.slice(3);
     if (list[2]) {
-      var facts = [].filter.call(stage.querySelectorAll(".facts"), function (f) { return f.offsetHeight; })[0] || stage.querySelector(".facts");
-      var top = (facts.offsetTop + facts.offsetHeight) / cellPx() + 0.4;   // 名字和亮點數字的下面
+      var role = stage.querySelector(".stage-role");   // 亮點數字搬到 about.html 了,改從職稱下面算
+      var top = (role.offsetTop + role.offsetHeight) / cellPx() + 0.6;
       var room = freeBottom - top - 1.4;   // 扣掉圖說
       if (room >= 2.5) {
         var c = fit(list[2], 6, room);

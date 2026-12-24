@@ -8,6 +8,14 @@
   <link rel="preload" href="fonts/zen-maru-gothic-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/site.css">
   <script>
+    // 第一次來的人先進房間開門頁;看過、點了分類或作品連結、搜尋引擎都直接看首頁
+    (function () {
+      var seen = null;
+      try { seen = localStorage.getItem("roomSeen"); } catch (e) { seen = "1"; }
+      if (!seen && !location.search && !location.hash && !/bot|crawl|spider|slurp|lighthouse|preview/i.test(navigator.userAgent)) location.replace("about.html");
+    })();
+  </script>
+  <script>
     // 先決定語言(網址 ?lang= → 上次的選擇 → 瀏覽器語言),避免畫面先閃英文
     (function () {
       var q = new URLSearchParams(location.search).get("lang"), s = null;
@@ -44,19 +52,6 @@
     <section class="stage" hidden>
       <h1 class="stage-name"><span class="l-en">Yi-Chen Lee</span><span class="l-zh">灰塵魚</span></h1>
       <p class="stage-role"><span class="l-en">Illustrator &amp; Visual Designer</span><span class="l-zh">插畫家・視覺設計師</span></p>
-      <!-- 亮點數字:文字直接在這裡改(英文、中文各一份),每行短一點才不會碰到右邊的角色 -->
-      <ul class="facts l-en">
-        <li><b>10+ years</b> in illustration and graphic design</li>
-        <li><b>35+ clients:</b> publishers, brands, government agencies</li>
-        <li><b>15 published books,</b> including children’s books</li>
-        <li><b>2.4M+ views</b> on an Olympics-inspired cat animation</li>
-      </ul>
-      <ul class="facts l-zh">
-        <li><b>10 年以上</b>插畫與平面設計經驗</li>
-        <li><b>35 個以上客戶：</b>出版社、品牌、政府機關</li>
-        <li><b>15 本出版書籍，</b>包括兒童繪本</li>
-        <li><b>240 萬次以上觀看：</b>奧運主題貓咪動畫</li>
-      </ul>
     </section>
 
     <!-- 第 4 個以後的 hero -->

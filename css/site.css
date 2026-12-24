@@ -582,3 +582,8 @@ html.lb-open { overflow: hidden; }
 @media (min-width: 900px) {
   .lightbox { left: calc(var(--u) * 8 + 4px); padding-left: 64px; }
 }
+
+/* 選單最後的「About me」:跟分類隔開一點 */
+.nav .nav-about { margin-top: calc(var(--u) / 2); }
+.nav .nav-about a { color: var(--vermilion); }
+.nav .nav-about a:hover { color: var(--ink); }

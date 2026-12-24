@@ -1,5 +1,296 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><title>Dustfish</title>
-<meta http-equiv="refresh" content="0; url=index.html">
-<link rel="canonical" href="index.html"></head>
-<body><a href="index.html">Dustfish portfolio</a></body></html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About me · Dustfish 灰塵魚 · Yi-Chen Lee 李宜蓁</title>
+  <meta name="description" content="Come into Dustfish's room: an illustrator who is a dog person, draws a lot of cats, and is allergic to cat hair. 走進灰塵魚的房間：狗派、畫很多貓、對貓毛過敏的插畫家。">
+  <link rel="preload" href="fonts/zen-maru-gothic-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="images/room/background.webp" as="image" media="(min-width: 700px)">
+  <link rel="preload" href="images/room/background-phone.webp" as="image" media="(max-width: 699px)">
+  <script>
+    // 語言:和首頁同一套(網址 ?lang= → 上次的選擇 → 瀏覽器語言)
+    (function () {
+      var q = new URLSearchParams(location.search).get("lang"), s = null;
+      try { s = localStorage.getItem("lang"); localStorage.setItem("roomSeen", "1"); } catch (e) {}
+      var nav = (navigator.languages || [navigator.language || ""]).join(",").toLowerCase();
+      var l = q === "zh" || q === "en" ? q : s === "zh" || s === "en" ? s : (/^zh/.test(nav) ? "zh" : "en");
+      document.documentElement.setAttribute("data-lang", l);
+      document.documentElement.lang = l === "zh" ? "zh-Hant" : "en";
+    })();
+  </script>
+  <style>
+    @font-face { font-family: "Zen Maru Gothic"; src: url("fonts/zen-maru-gothic-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+    @font-face { font-family: "Zen Maru Gothic"; src: url("fonts/zen-maru-gothic-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+    :root {
+      --wall: #f2f6f3; --rule: rgba(47, 125, 91, 0.2); --u: clamp(28px, calc(100vw / 30), 56px); --ink: #1d1d1b; --ink-soft: #4b4f47; --green-ink: #22573f; --vermilion: #c8442f;
+      --font: "Zen Maru Gothic", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      --bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    * { box-sizing: border-box; }
+    html[data-lang="zh"] .l-en, html:not([data-lang="zh"]) .l-zh { display: none !important; }
+    /* 跟其他頁一樣的稿紙方格 */
+    body { margin: 0; background-color: var(--wall);
+      background-image: linear-gradient(var(--rule) 1px, transparent 1px), linear-gradient(90deg, var(--rule) 1px, transparent 1px);
+      background-size: var(--u) var(--u); color: var(--ink); font-family: var(--font); font-weight: 500; }
+    a { color: inherit; }
+
+    /* ---------- 上方:logo、語言、跳過 ---------- */
+    .top {
+      position: absolute; inset: 0 0 auto 0; z-index: 10; height: 72px;
+      display: flex; align-items: center; gap: 20px; padding: 18px clamp(16px, 3vw, 40px);
+    }
+    .top .logo img { display: block; height: 34px; width: auto; }
+    .top .sp { flex: 1; }
+    .lang { font-size: 14px; color: var(--ink-soft); }
+    .lang button { font: inherit; color: inherit; background: none; border: 0; padding: 4px; cursor: pointer; }
+    .lang button[aria-pressed="true"] { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+    .skip {
+      display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border-radius: 999px;
+      background: var(--ink); color: var(--wall); text-decoration: none; font-weight: 700; font-size: 15px;
+      transition: transform 0.2s var(--ease-out), background 0.2s;
+    }
+    .skip:hover, .skip:focus-visible { background: var(--vermilion); transform: translateX(3px); }
+
+    /* ---------- 房間:每個圖層用 --x --y --w(畫布的百分比)定位,手機版換 --px --py --pw ---------- */
+    .room { position: relative; min-height: 100vh; padding-top: 72px; display: grid; place-items: center; overflow: hidden; }
+    .scene {
+      position: relative;
+      width: min(100vw, calc((100vh - 72px) * 1.6));   /* 16:10 整張放得進一個畫面(扣掉上方那條) */
+      aspect-ratio: 16 / 10;
+    }
+    .ly { position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); width: calc(var(--w) * 1%); display: block; }
+    .ly img { display: block; width: 100%; height: auto; }
+    img.ly { height: auto; }
+    .phone-only { display: none; }
+
+    /* 一句話自介:放在牆上空白處 */
+    .quote {
+      position: absolute; left: 4%; top: 5%; width: 25%; margin: 0;
+      font-size: clamp(14px, 1.3vw, 22px); line-height: 1.5; font-weight: 700;
+      animation: fade-up 0.8s var(--ease-out) 1.9s both;
+    }
+    .quote small { display: block; margin-top: 0.5em; font-size: 0.62em; font-weight: 500; color: var(--ink-soft); }
+    .quote .hint { display: block; margin-top: 0.7em; font-size: 0.6em; color: var(--green-ink); }
+
+    /* ---------- 可以點的東西 ---------- */
+    .obj, .word { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    .obj img { transform-origin: 50% 100%; transition: transform 0.35s var(--bounce), filter 0.3s; }
+    .word img { transform-origin: 50% 50%; transition: transform 0.3s var(--bounce); }
+    .obj, .word { transition: opacity 0.3s; outline: none; }
+
+    /* 滑過任何一個:同一類的物件跳起來、字晃一下,其他的淡一點 */
+    .scene.focus .obj, .scene.focus .word { opacity: 0.45; }
+    .scene.focus .on { opacity: 1; }
+    .obj.on img { transform: translateY(-4%) scale(1.04); filter: drop-shadow(0 12px 10px rgba(29, 29, 27, 0.18)); }
+    .word.on img { animation: wiggle 0.5s ease-in-out; transform: scale(1.06); }
+    .obj:focus-visible img, .word:focus-visible img { outline: 3px solid var(--vermilion); outline-offset: 6px; border-radius: 8px; }
+    .obj.pressed img { transform: translateY(2%) scale(0.96, 0.92); transition-duration: 0.12s; }
+
+    /* 中文模式:手寫英文下面加一個中文小標 */
+    .word .zh {
+      position: absolute; left: 50%; top: 100%; transform: translate(-50%, 2px);
+      white-space: nowrap; padding: 1px 10px; border-radius: 999px; background: var(--ink); color: var(--wall);
+      font-size: clamp(11px, 0.9vw, 14px); line-height: 1.6;
+    }
+
+    /* ---------- 開場動畫:東西一個個掉到桌上,字像用筆寫出來 ---------- */
+    .bg { animation: fade 0.6s ease-out both; }
+    .drop { animation: drop 0.75s var(--bounce) both; animation-delay: var(--d, 0.3s); }
+    .write { animation: write 0.7s ease-out both; animation-delay: var(--d, 1.2s); }
+    .shiba-bob img { animation: bob 3.2s ease-in-out 2.4s infinite; }
+    .shiba-bob.on img { animation: none; }
+    /* 揮手:第二張(手放下)疊在上面,平常每幾秒揮兩下,滑過時一直揮 */
+    .shiba-bob { display: block; }
+    .shiba-bob .f2 { position: absolute; left: 0; top: 0; opacity: 0;
+      animation: bob 3.2s ease-in-out 2.4s infinite, wave 4.8s step-end 2.4s infinite; }
+    .shiba-bob.on .f2 { animation: wave-fast 0.5s step-end infinite; }
+
+    @keyframes fade { from { opacity: 0; } }
+    @keyframes fade-up { from { opacity: 0; transform: translateY(10px); } }
+    @keyframes drop { 0% { opacity: 0; transform: translateY(-14%); } 60% { opacity: 1; } 100% { transform: none; } }
+    @keyframes write { from { clip-path: inset(-60% 100% -60% -10%); } to { clip-path: inset(-60% -10% -60% -10%); } }
+    @keyframes wiggle { 25% { transform: scale(1.06) rotate(-3deg); } 60% { transform: scale(1.06) rotate(2.5deg); } }
+    @keyframes bob { 0%, 100% { transform: none; } 50% { transform: translateY(-1.6%) rotate(-0.8deg); } }
+    @keyframes wave { 0%, 100% { opacity: 0; } 72% { opacity: 1; } 78% { opacity: 0; } 84% { opacity: 1; } 90% { opacity: 0; } }
+    @keyframes wave-fast { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+    @keyframes nudge { 50% { transform: translateY(5px); } }
+
+    /* ---------- 下面:幾行真的自介 ---------- */
+    .bio { max-width: 640px; margin: 0 auto; padding: 24px 24px 72px; font-size: 16px; line-height: 1.75; }
+    .bio h1 { margin: 0 0 4px; font-size: 28px; }
+    .bio .role { margin: 0 0 16px; color: var(--green-ink); font-weight: 700; }
+    .bio p { margin: 0 0 12px; }
+    .bio .facts { margin: 4px 0 20px; padding: 14px 18px; list-style: none; background: rgba(255,255,255,0.8); border-radius: 14px; }
+    .bio .facts li { margin: 2px 0; }
+    .bio .facts b { margin-right: 0.25em; }
+    .bio .go { display: inline-block; margin-top: 12px; font-weight: 700; color: var(--vermilion); text-decoration: none; }
+    .bio .go:hover { text-decoration: underline; }
+    .down {
+      position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%);
+      font-size: 13px; color: var(--ink-soft); text-decoration: none; animation: fade 0.6s 2.6s both;
+    }
+    .down span { display: inline-block; animation: nudge 1.8s ease-in-out infinite; }
+
+    /* ---------- 手機:直式畫布 1600×2000 ---------- */
+    @media (max-width: 699px) {
+      :root { --u: 32px; }
+      .desk-only { display: none; }
+      .phone-only { display: block; }
+      .top { gap: 12px; padding: 12px 14px; height: 56px; }
+      .top .logo img { height: 26px; }
+      .skip { padding: 7px 13px; font-size: 13px; }
+      .room { min-height: 0; padding-top: 56px; }
+      .scene { width: 100vw; aspect-ratio: 4 / 5; }
+      .ly { left: calc(var(--px) * 1%); top: calc(var(--py) * 1%); width: calc(var(--pw) * 1%); }
+      .lang { font-size: 13px; white-space: nowrap; }
+      .skip .long { display: none; }
+      .room { display: block; }
+      .quote-m { margin: 8px 20px 0; font-size: 17px; line-height: 1.5; font-weight: 700; animation: fade-up 0.8s var(--ease-out) 0.2s both; }
+      .quote-m small { display: block; margin-top: 6px; font-size: 13px; font-weight: 500; color: var(--green-ink); }
+      .scene { margin-top: -6%; }
+      .down { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Dustfish illustration" width="900" height="234"></a>
+    <span class="sp"></span>
+    <div class="lang" role="group" aria-label="Language 語言">
+      <button type="button" data-set-lang="en" lang="en">EN</button> / <button type="button" data-set-lang="zh" lang="zh-Hant">中文</button>
+    </div>
+    <a class="skip" href="index.html"><span class="l-en">Skip<span class="long"> · See my work</span></span><span class="l-zh">跳過<span class="long">・看作品</span></span> <span aria-hidden="true">→</span></a>
+  </header>
+
+  <main>
+    <section class="room" aria-label="My room">
+      <!-- 手機:這句話放在插畫上面 -->
+      <p class="quote-m phone-only">
+        <span class="l-en">I’m a dog person who draws a lot of cats — and I’m allergic to cat hair.</span>
+        <span class="l-zh">我是狗派，但我畫很多貓——而且我對貓毛過敏。</span>
+        <small><span class="l-en">Tap something on the shelves to see my work ↓</span><span class="l-zh">點架上的東西，看我的作品 ↓</span></small>
+      </p>
+      <div class="scene">
+        <!-- 背景(桌子、檯燈、植物)。手機版是兩層架子,檯燈另外放 -->
+        <img class="ly bg desk-only" src="images/room/background.webp" alt="" style="--x:0;--y:18;--w:100">
+        <img class="ly bg phone-only" src="images/room/background-phone.webp" alt="" style="--px:0;--py:34;--pw:100">
+        <img class="ly drop phone-only" src="images/room/lamp.webp" alt="" style="--px:12.81;--py:58.75;--pw:15.63;--d:.25s">
+
+        <p class="quote desk-only">
+          <span class="l-en">I’m a dog person who draws a lot of cats — and I’m allergic to cat hair.</span>
+          <span class="l-zh">我是狗派，但我畫很多貓——而且我對貓毛過敏。</span>
+          <small><span class="l-en">Yi-Chen Lee (Dustfish) · Illustrator &amp; Visual Designer</span><span class="l-zh">灰塵魚（李宜蓁）・插畫家・視覺設計師</span></small>
+          <span class="hint"><span class="l-en">Pick something on the desk to see my work ↓</span><span class="l-zh">點桌上的東西，看我的作品 ↓</span></span>
+        </p>
+
+        <!-- 每一類有兩個連結:物件本身和手寫的字,滑過其中一個兩個都會動 -->
+        <a class="ly obj drop" data-cat="books" href="index.html?cat=books" tabindex="-1" aria-hidden="true"
+           style="--x:8;--y:36.6;--w:20.81;--px:9.25;--py:32;--pw:24.97;--d:.3s"><img src="images/room/bookspublishing.webp" alt=""></a>
+        <a class="ly obj drop" data-cat="exhibitions" href="index.html?cat=exhibitions" tabindex="-1" aria-hidden="true"
+           style="--x:28.75;--y:29.4;--w:20;--px:56.75;--py:27;--pw:25.2;--d:.45s"><img src="images/room/exhibitionsgraphicdesign.webp" alt=""></a>
+        <a class="ly obj drop shiba-bob" data-cat="characters" href="index.html?cat=characters" tabindex="-1" aria-hidden="true"
+           style="--x:41.12;--y:43.2;--w:24.31;--px:36.5;--py:36.85;--pw:24.65;--d:.6s"><img src="images/room/charactersip.webp" alt=""><img class="f2" src="images/room/charactersip-2.webp" alt=""></a>
+        <a class="ly obj drop" data-cat="storytelling" href="index.html?cat=storytelling" tabindex="-1" aria-hidden="true"
+           style="--x:22.75;--y:57.2;--w:17.44;--px:38.75;--py:69.6;--pw:21.27;--d:.75s"><img src="images/room/storytelling.webp" alt=""></a>
+        <a class="ly obj drop" data-cat="packaging" href="index.html?cat=packaging" tabindex="-1" aria-hidden="true"
+           style="--x:73.88;--y:51.8;--w:20.12;--px:63.75;--py:62;--pw:27.77;--d:.9s"><img src="images/room/packagingmerchandise.webp" alt=""></a>
+
+        <a class="ly word write" data-cat="books" href="index.html?cat=books" aria-label="Books &amp; Publishing 書籍與出版"
+           style="--x:2.66;--y:32.05;--w:20.19;--px:6.25;--py:23.35;--pw:26.24;--d:1.2s"><img src="images/room/bookspublishing-word.webp" alt=""></a>
+        <a class="ly word write" data-cat="exhibitions" href="index.html?cat=exhibitions" aria-label="Exhibitions &amp; Graphic Design 展覽與平面設計"
+           style="--x:30.16;--y:17.7;--w:19.84;--px:58.88;--py:17.9;--pw:26.99;--d:1.35s"><img src="images/room/exhibitionsgraphicdesign-word.webp" alt=""></a>
+        <a class="ly word write" data-cat="characters" href="index.html?cat=characters" aria-label="Characters &amp; IP 角色與 IP"
+           style="--x:43.75;--y:67.85;--w:17.12;--px:37.81;--py:49.8;--pw:24.15;--d:1.5s"><img src="images/room/charactersip-word.webp" alt=""></a>
+        <a class="ly word write" data-cat="storytelling" href="index.html?cat=storytelling" aria-label="Storytelling 圖像故事"
+           style="--x:22.31;--y:71.2;--w:15.94;--px:36.25;--py:78.6;--pw:21.55;--d:1.65s"><img src="images/room/storytelling-word.webp" alt=""></a>
+        <a class="ly word write" data-cat="packaging" href="index.html?cat=packaging" aria-label="Packaging &amp; Merchandise 包裝與周邊"
+           style="--x:84.62;--y:47.95;--w:13.63;--px:75.75;--py:54.9;--pw:20.98;--d:1.8s"><img src="images/room/packagingmerchandise-word.webp" alt=""></a>
+      </div>
+      <a class="down desk-only" href="#bio"><span class="l-en">More about me</span><span class="l-zh">更多關於我</span> <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <!-- 幾行真的自介(之後可以直接改這裡的文字) -->
+    <section class="bio" id="bio">
+      <h1><span class="l-en">Hi, I’m Yi-Chen (Dustfish)</span><span class="l-zh">嗨，我是灰塵魚（李宜蓁）</span></h1>
+      <p class="role"><span class="l-en">Illustrator &amp; Visual Designer</span><span class="l-zh">插畫家・視覺設計師</span></p>
+      <p class="l-en">For over ten years I’ve drawn characters, books, packaging and exhibitions for publishers, brands and government agencies. I turn ideas into visuals with personality, stories, and a human touch.</p>
+      <p class="l-zh">十多年來，我為出版社、品牌和政府機關畫角色、書籍、包裝和展覽。我把想法變成有個性、有故事、有溫度的畫面。</p>
+      <!-- 亮點數字(從首頁搬過來):文字直接在這裡改 -->
+      <ul class="facts l-en">
+        <li><b>10+ years</b> in illustration and graphic design</li>
+        <li><b>35+ clients:</b> publishers, brands, government agencies</li>
+        <li><b>15 published books,</b> including children’s books</li>
+        <li><b>2.4M+ views</b> on an Olympics-inspired cat animation</li>
+      </ul>
+      <ul class="facts l-zh">
+        <li><b>10 年以上</b>插畫與平面設計經驗</li>
+        <li><b>35 個以上客戶：</b>出版社、品牌、政府機關</li>
+        <li><b>15 本出版書籍，</b>包括兒童繪本</li>
+        <li><b>240 萬次以上觀看：</b>奧運主題貓咪動畫</li>
+      </ul>
+      <p>
+        <a href="mailto:dustfishillustration@gmail.com">dustfishillustration@gmail.com</a> ·
+        <a href="https://www.linkedin.com/in/yi-chen-lee-9b37a62ba">LinkedIn</a> ·
+        <a href="https://www.instagram.com/dust_fish_/">Instagram</a>
+      </p>
+      <a class="go" href="index.html"><span class="l-en">See more of my work →</span><span class="l-zh">看更多作品 →</span></a>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      // 語言切換
+      function mark() {
+        var l = document.documentElement.getAttribute("data-lang");
+        document.querySelectorAll("[data-set-lang]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-set-lang") === l ? "true" : "false"); });
+      }
+      document.addEventListener("click", function (e) {
+        var b = e.target.closest("[data-set-lang]");
+        if (!b) return;
+        var l = b.getAttribute("data-set-lang");
+        try { localStorage.setItem("lang", l); } catch (err) {}
+        document.documentElement.setAttribute("data-lang", l);
+        document.documentElement.lang = l === "zh" ? "zh-Hant" : "en";
+        mark();
+      });
+      mark();
+
+      // 滑過物件或字:同一類一起動
+      var scene = document.querySelector(".scene");
+      function on(cat) {
+        scene.classList.toggle("focus", !!cat);
+        scene.querySelectorAll("[data-cat]").forEach(function (a) { a.classList.toggle("on", a.getAttribute("data-cat") === cat); });
+      }
+      scene.querySelectorAll("[data-cat]").forEach(function (a) {
+        a.addEventListener("mouseenter", function () { on(a.getAttribute("data-cat")); });
+        a.addEventListener("mouseleave", function () { on(null); });
+        a.addEventListener("focus", function () { on(a.getAttribute("data-cat")); });
+        a.addEventListener("blur", function () { on(null); });
+        // 點下去:物件壓扁一下再跳頁
+        a.addEventListener("click", function (e) {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+          if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+          e.preventDefault();
+          var cat = a.getAttribute("data-cat");
+          scene.querySelectorAll('.obj[data-cat="' + cat + '"]').forEach(function (o) { o.classList.add("pressed"); });
+          setTimeout(function () { location.href = a.href; }, 160);
+        });
+      });
+      // 從別頁按上一頁回來時,把按下的狀態清掉
+      window.addEventListener("pageshow", function () {
+        scene.querySelectorAll(".pressed").forEach(function (o) { o.classList.remove("pressed"); });
+        on(null);
+      });
+      // 擋右鍵存圖(跟其他頁一樣)
+      document.addEventListener("contextmenu", function (e) { if (e.target.tagName === "IMG") e.preventDefault(); });
+      document.addEventListener("dragstart", function (e) { if (e.target.tagName === "IMG") e.preventDefault(); });
+    })();
+  </script>
+</body>
+</html>
