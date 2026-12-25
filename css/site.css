@@ -274,6 +274,10 @@ img { display: block; -webkit-user-drag: none; user-select: none; }
   overflow: hidden;
 }
 .plate-cap b { color: var(--ink); font-weight: 700; overflow: hidden; text-overflow: ellipsis; }
+/* 名稱在上、副標在下,兩行都放在同一格高裡 */
+.plate-name { flex: 0 1 auto; min-width: 0; line-height: 1.2; }
+.plate-name b, .plate-sub { display: block; overflow: hidden; text-overflow: ellipsis; }
+.plate-sub { letter-spacing: 0.02em; text-transform: none; }
 .plate:hover .plate-cap b { text-decoration: underline; text-decoration-color: var(--vermilion); text-underline-offset: 4px; }
 
 /* 貼上去的動作:只在切換分類時發生一次 */
@@ -317,6 +321,7 @@ img { display: block; -webkit-user-drag: none; user-select: none; }
   line-height: calc(var(--u) / 2);
   letter-spacing: 0.04em;
 }
+.project-title .project-sub { font-size: 18px; font-weight: 700; color: var(--green-ink); letter-spacing: 0.01em; }   /* 副標:這是什麼作品 */
 /* 專案資訊:每一項是「小標籤在上、內容在下」,項目之間空一格 */
 .project-meta {
   margin: calc(var(--u) * 0.5) 0 0;
@@ -504,6 +509,8 @@ img { display: block; -webkit-user-drag: none; user-select: none; }
 
   /* 專案頁 */
   .project-title { font-size: 26px; line-height: 1.25; }
+  .project-title span { line-height: 1.4; }
+  .project-title .project-sub { font-size: 17px; margin: 4px 0 2px; }
   .project-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(var(--u) / 2) calc(var(--u) / 2); }
   .project-summary { margin-top: calc(var(--u) * 0.75); }
   .section { scroll-margin-top: calc(var(--u) * 2.5); }   /* 不要被頂部橫條蓋住 */

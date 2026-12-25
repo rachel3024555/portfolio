@@ -168,7 +168,10 @@
       var href = "project.html?id=" + encodeURIComponent(it.project) + "&from=" + it.from + "#" + it.anchor;
       var a = el("a", { class: "plate", href: href, style: "--span:" + span + ";--i:" + i }, [
         el("div", { class: "plate-img" }, [el("img", { src: it.thumb, alt: L(it.title, it.titleZh) + ": " + L(it.label, it.labelZh), loading: i > 5 ? "lazy" : "eager", width: it.w, height: it.h })]),
-        el("div", { class: "plate-cap" }, [el("b", { text: L(it.title, it.titleZh) }), el("span", { text: it.year })])
+        el("div", { class: "plate-cap" }, [
+          el("div", { class: "plate-name" }, [el("b", { text: L(it.title, it.titleZh) })].concat(
+            it.subtitle || it.subtitleZh ? [el("span", { class: "plate-sub", text: L(it.subtitle, it.subtitleZh) })] : []))
+        ])
       ]);
       a.addEventListener("click", function (e) {
         // 一般點擊:開大圖;按 Ctrl/⌘/中鍵 仍照連結開新分頁
@@ -288,7 +291,7 @@
         style: style
       }, [
         el("img", { class: "hero-img", src: pic(it), alt: t("from") + L(it.title, it.titleZh), width: it.w, height: it.h, loading: loading }),
-        el("span", { class: "hero-cap" }, [title, el("span", { text: [L(it.type, it.typeZh), it.year].filter(Boolean).join(LANG === "zh" ? "，" : ", ") })])
+        el("span", { class: "hero-cap" }, [title, el("span", { text: [L(it.subtitle, it.subtitleZh) || L(it.type, it.typeZh), it.year].filter(Boolean).join(LANG === "zh" ? "，" : ", ") })])
       ]);
     }
     function place(it, x, y, size) {
@@ -460,6 +463,9 @@
         title.appendChild(document.createTextNode(p.title));
         if (p.titleZh) title.appendChild(el("span", { lang: "zh-Hant", text: p.titleZh }));
       }
+      // 副標緊接在大標題下面
+      var sub = L(p.subtitle, p.subtitleZh);
+      if (sub) title.insertBefore(el("span", { class: "project-sub", text: sub }), title.childNodes[1] || null);
       var meta = el("dl", { class: "project-meta" });
       var names = t("meta");
       [L(p.types, p.typesZh), L(p.client, p.clientZh), p.year, L(p.role, p.roleZh)].forEach(function (v, i) {

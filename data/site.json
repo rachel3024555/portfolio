@@ -4,6 +4,8 @@
    "project": "eat-well-yangmei",
    "title": "Eat Well in Yangmei",
    "titleZh": "食在梅好",
+   "subtitle": "Exhibition Design & Illustration",
+   "subtitleZh": "展覽設計與插畫",
    "type": "Exhibitions & Graphic Design",
    "typeZh": "展覽與平面設計",
    "year": "2024",
@@ -16,6 +18,8 @@
    "project": "red-dragon-fruit",
    "title": "The Metamorphosis of the Little Red Dragon Fruit",
    "titleZh": "小仙紅龍果變形記",
+   "subtitle": "Children's Picture Book",
+   "subtitleZh": "兒童繪本",
    "type": "Books & Publishing",
    "typeZh": "書籍與出版",
    "year": "2024",
@@ -28,6 +32,8 @@
    "project": "cats-in-competition",
    "title": "Cats in Competition",
    "titleZh": "運動貓貓",
+   "subtitle": "Original Character IP & Merchandise",
+   "subtitleZh": "自創角色 IP 與延伸設計",
    "type": "Characters & IP",
    "typeZh": "角色與 IP",
    "year": "",
@@ -38,8 +44,10 @@
   },
   {
    "project": "taoyuan-design-cool",
-   "title": "Taoyuan Design Cool – Gift Design",
+   "title": "Taoyuan Design Cool",
    "titleZh": "桃園設計庫伴手禮",
+   "subtitle": "Gift Set Design",
+   "subtitleZh": "伴手禮設計",
    "type": "Packaging & Merchandise",
    "typeZh": "包裝與周邊商品",
    "year": "2023",
@@ -50,8 +58,10 @@
   },
   {
    "project": "gift-yangmei",
-   "title": "Yangmei Principal Cat – Souvenir & Gift Design",
-   "titleZh": "揚眉貓校長禮品設計",
+   "title": "Yangmei Principal Cat",
+   "titleZh": "揚眉貓校長",
+   "subtitle": "Mascot & Merchandise Design",
+   "subtitleZh": "吉祥物與周邊設計",
    "type": "Characters & IP",
    "typeZh": "角色與 IP",
    "year": "",
@@ -71,6 +81,8 @@
      "project": "red-dragon-fruit",
      "title": "The Metamorphosis of the Little Red Dragon Fruit",
      "titleZh": "小仙紅龍果變形記",
+     "subtitle": "Children's Picture Book",
+     "subtitleZh": "兒童繪本",
      "type": "Books & Publishing",
      "year": "2024",
      "thumb": "images/work/red-dragon-fruit/character-design-thumb.webp",
@@ -85,6 +97,8 @@
      "project": "cats-in-competition",
      "title": "Cats in Competition",
      "titleZh": "運動貓貓",
+     "subtitle": "Original Character IP & Merchandise",
+     "subtitleZh": "自創角色 IP 與延伸設計",
      "type": "Character Design",
      "year": "",
      "thumb": "images/work/cats-in-competition/main-illustration-thumb.webp",
@@ -99,6 +113,8 @@
      "project": "cats-in-competition",
      "title": "Cats in Competition",
      "titleZh": "運動貓貓",
+     "subtitle": "Original Character IP & Merchandise",
+     "subtitleZh": "自創角色 IP 與延伸設計",
      "type": "Character Design",
      "year": "",
      "thumb": "images/work/cats-in-competition/main-illustration2-thumb.webp",
@@ -111,8 +127,10 @@
     },
     {
      "project": "gift-yangmei",
-     "title": "Yangmei Principal Cat – Souvenir & Gift Design",
-     "titleZh": "揚眉貓校長禮品設計",
+     "title": "Yangmei Principal Cat",
+     "titleZh": "揚眉貓校長",
+     "subtitle": "Mascot & Merchandise Design",
+     "subtitleZh": "吉祥物與周邊設計",
      "type": "Character IP",
      "year": "",
      "thumb": "images/work/gift-yangmei/principal-cat-thumb.webp",
@@ -127,6 +145,8 @@
      "project": "moments-of-love",
      "title": "Moments of Love",
      "titleZh": "梅好時刻",
+     "subtitle": "Exhibition Poster & Gift",
+     "subtitleZh": "展覽海報與紀念品",
      "type": "Poster Design",
      "year": "2024",
      "thumb": "images/work/moments-of-love/digital-stamp-thumb.webp",
@@ -141,6 +161,8 @@
      "project": "single-dog",
      "title": "The Single Dogs",
      "titleZh": "單身狗們",
+     "subtitle": "Self-Published Illustrated Book",
+     "subtitleZh": "自創圖文書",
      "type": "Illustrated Book",
      "year": "2021",
      "thumb": "images/work/single-dog/sing-book-illustrations-07-thumb.webp",
@@ -150,6 +172,38 @@
      "label": "Matchmaker Shiba Inu, a dog version of Yue Lao, the deity of romantic relationships.",
      "labelZh": "月老柴犬：狗狗版的月老，掌管姻緣的神明。",
      "anchor": "characters-charms"
+    },
+    {
+     "project": "toofie-story",
+     "title": "Toofie",
+     "titleZh": "牙齒大冒險",
+     "subtitle": "Original Animation Concept",
+     "subtitleZh": "原創動畫概念設計",
+     "type": "Storytelling",
+     "year": "2025",
+     "thumb": "images/work/toofie-story/character-lineup-thumb.webp",
+     "src": "images/work/toofie-story/character-lineup.webp",
+     "w": 900,
+     "h": 740,
+     "label": "Character lineup: the dentist, Toofie, the Tooth Fairy, and the mint leaf.",
+     "labelZh": "角色比例圖：牙醫、Toofie、牙仙子、薄荷葉。",
+     "anchor": "character-design"
+    },
+    {
+     "project": "toofie-story",
+     "title": "Toofie",
+     "titleZh": "牙齒大冒險",
+     "subtitle": "Original Animation Concept",
+     "subtitleZh": "原創動畫概念設計",
+     "type": "Storytelling",
+     "year": "2025",
+     "thumb": "images/work/toofie-story/expression-sheet-thumb.webp",
+     "src": "images/work/toofie-story/expression-sheet.webp",
+     "w": 900,
+     "h": 506,
+     "label": "Expression sheet",
+     "labelZh": "表情設定",
+     "anchor": "expressions-action-poses"
     }
    ]
   },
@@ -162,6 +216,8 @@
      "project": "cats-in-competition",
      "title": "Cats in Competition",
      "titleZh": "運動貓貓",
+     "subtitle": "Original Character IP & Merchandise",
+     "subtitleZh": "自創角色 IP 與延伸設計",
      "type": "Character Design",
      "year": "",
      "thumb": "images/work/cats-in-competition/brand-collaborations1-thumb.webp",
@@ -176,6 +232,8 @@
      "project": "cats-in-competition",
      "title": "Cats in Competition",
      "titleZh": "運動貓貓",
+     "subtitle": "Original Character IP & Merchandise",
+     "subtitleZh": "自創角色 IP 與延伸設計",
      "type": "Character Design",
      "year": "",
      "thumb": "images/work/cats-in-competition/brand-collaborations2-thumb.webp",
@@ -190,6 +248,8 @@
      "project": "cats-in-competition",
      "title": "Cats in Competition",
      "titleZh": "運動貓貓",
+     "subtitle": "Original Character IP & Merchandise",
+     "subtitleZh": "自創角色 IP 與延伸設計",
      "type": "Character Design",
      "year": "",
      "thumb": "images/work/cats-in-competition/brand-collaborations5-thumb.webp",
@@ -202,8 +262,10 @@
     },
     {
      "project": "taoyuan-design-cool",
-     "title": "Taoyuan Design Cool – Gift Design",
+     "title": "Taoyuan Design Cool",
      "titleZh": "桃園設計庫伴手禮",
+     "subtitle": "Gift Set Design",
+     "subtitleZh": "伴手禮設計",
      "type": "Packaging & Gifts",
      "year": "2023",
      "thumb": "images/work/taoyuan-design-cool/final-products-thumb.webp",
@@ -216,8 +278,10 @@
     },
     {
      "project": "gift-yangmei",
-     "title": "Yangmei Principal Cat – Souvenir & Gift Design",
-     "titleZh": "揚眉貓校長禮品設計",
+     "title": "Yangmei Principal Cat",
+     "titleZh": "揚眉貓校長",
+     "subtitle": "Mascot & Merchandise Design",
+     "subtitleZh": "吉祥物與周邊設計",
      "type": "Character IP",
      "year": "",
      "thumb": "images/work/gift-yangmei/new-year-gift-box-01-thumb.webp",
@@ -232,6 +296,8 @@
      "project": "moments-of-love",
      "title": "Moments of Love",
      "titleZh": "梅好時刻",
+     "subtitle": "Exhibition Poster & Gift",
+     "subtitleZh": "展覽海報與紀念品",
      "type": "Poster Design",
      "year": "2024",
      "thumb": "images/work/moments-of-love/keychain-thumb.webp",
@@ -246,6 +312,8 @@
      "project": "single-dog",
      "title": "The Single Dogs",
      "titleZh": "單身狗們",
+     "subtitle": "Self-Published Illustrated Book",
+     "subtitleZh": "自創圖文書",
      "type": "Illustrated Book",
      "year": "2021",
      "thumb": "images/work/single-dog/sing-book-illustrations-08-thumb.webp",
@@ -255,6 +323,22 @@
      "label": "Find-Your-Match Charm, an omamori featuring the Matchmaker Shiba Inu.",
      "labelZh": "姻緣御守，上面是月老柴犬。",
      "anchor": "characters-charms"
+    },
+    {
+     "project": "road-of-love",
+     "title": "The Road of Love, a Hakka-language EP",
+     "titleZh": "愛的路途",
+     "subtitle": "CD Illustration Design",
+     "subtitleZh": "CD 插畫設計",
+     "type": "Music, Album Illustration",
+     "year": "2022",
+     "thumb": "images/work/road-of-love/gift-masks-thumb.webp",
+     "src": "images/work/road-of-love/gift-masks.webp",
+     "w": 900,
+     "h": 596,
+     "label": "The EP came out during the COVID-19 pandemic, and the singer wanted to give face masks to her fans, so I turned the EP illustrations into mask designs.",
+     "labelZh": "EP 在疫情期間發行，歌手希望送口罩給歌迷，所以我把 EP 的插畫延伸成口罩設計。",
+     "anchor": "gift-face-masks"
     }
    ]
   },
@@ -267,6 +351,8 @@
      "project": "eat-well-yangmei",
      "title": "Eat Well in Yangmei",
      "titleZh": "食在梅好",
+     "subtitle": "Exhibition Design & Illustration",
+     "subtitleZh": "展覽設計與插畫",
      "type": "Character IP",
      "year": "2024",
      "thumb": "images/work/eat-well-yangmei/key-visual-poster-thumb.webp",
@@ -281,6 +367,8 @@
      "project": "moments-of-love",
      "title": "Moments of Love",
      "titleZh": "梅好時刻",
+     "subtitle": "Exhibition Poster & Gift",
+     "subtitleZh": "展覽海報與紀念品",
      "type": "Poster Design",
      "year": "2024",
      "thumb": "images/work/moments-of-love/key-visual-01-thumb.webp",
@@ -290,6 +378,22 @@
      "label": "A poster design for an exhibition celebrating love, combining the imagery of bayberries with the traditional Chinese character for “love” (愛) to create a visual connection to the exhibition theme.",
      "labelZh": "愛情主題展覽的海報，把楊梅（水果）的意象和「愛」字結合在一起，呼應展覽主題。",
      "anchor": "key-visual-poster"
+    },
+    {
+     "project": "road-of-love",
+     "title": "The Road of Love, a Hakka-language EP",
+     "titleZh": "愛的路途",
+     "subtitle": "CD Illustration Design",
+     "subtitleZh": "CD 插畫設計",
+     "type": "Music, Album Illustration",
+     "year": "2022",
+     "thumb": "images/work/road-of-love/ep-cover-thumb.webp",
+     "src": "images/work/road-of-love/ep-cover.webp",
+     "w": 900,
+     "h": 596,
+     "label": "Cover: walking down the road with her guitar",
+     "labelZh": "封面：抱著吉他往前走的路",
+     "anchor": "ep-packaging"
     }
    ]
   },
@@ -302,6 +406,8 @@
      "project": "red-dragon-fruit",
      "title": "The Metamorphosis of the Little Red Dragon Fruit",
      "titleZh": "小仙紅龍果變形記",
+     "subtitle": "Children's Picture Book",
+     "subtitleZh": "兒童繪本",
      "type": "Books & Publishing",
      "year": "2024",
      "thumb": "images/work/red-dragon-fruit/cover-illustration-thumb.webp",
@@ -316,20 +422,56 @@
      "project": "textbook-illustration",
      "title": "Educational Textbook Illustration",
      "titleZh": "課本插畫",
+     "subtitle": "",
+     "subtitleZh": "",
      "type": "Books & Publishing",
      "year": "",
      "thumb": "images/work/textbook-illustration/senior-high-school-01-thumb.webp",
      "src": "images/work/textbook-illustration/senior-high-school-01.webp",
      "w": 663,
      "h": 900,
-     "label": "Senior High School Textbooks | 龍騰文化",
-     "labelZh": "高中課本｜龍騰文化",
+     "label": "Textbook cover",
+     "labelZh": "課本封面",
+     "anchor": "senior-high-school-textbooks"
+    },
+    {
+     "project": "textbook-illustration",
+     "title": "Educational Textbook Illustration",
+     "titleZh": "課本插畫",
+     "subtitle": "",
+     "subtitleZh": "",
+     "type": "Books & Publishing",
+     "year": "",
+     "thumb": "images/work/textbook-illustration/senior-high-school-03-thumb.webp",
+     "src": "images/work/textbook-illustration/senior-high-school-03.webp",
+     "w": 502,
+     "h": 900,
+     "label": "“Xiangji Studio” by Gui Youguang (1507–1571), a Ming dynasty writer describing his study and family home. This was my first illustration for Lungteng. The house and its layout had to be historically accurate, but the text gives only fragments, so the publisher consulted experts and I revised the drawing several times. It felt like archaeology, and I had a lot of fun with it.",
+     "labelZh": "〈項脊軒志〉，明代作家歸有光描寫自己的書房與家。這是我第一張幫龍騰畫的圖。插畫裡的房屋和格局必須符合事實，但文章只留下片段的描述，所以出版社請教專家確認，我也配合修改了好幾次。過程很像考古，是我覺得很好玩的經驗。",
+     "anchor": "senior-high-school-textbooks"
+    },
+    {
+     "project": "textbook-illustration",
+     "title": "Educational Textbook Illustration",
+     "titleZh": "課本插畫",
+     "subtitle": "",
+     "subtitleZh": "",
+     "type": "Books & Publishing",
+     "year": "",
+     "thumb": "images/work/textbook-illustration/senior-high-school-05-thumb.webp",
+     "src": "images/work/textbook-illustration/senior-high-school-05.webp",
+     "w": 663,
+     "h": 900,
+     "label": "“A Steelyard” tells of ordinary people oppressed under Japanese colonial rule in Taiwan (1895–1945).",
+     "labelZh": "〈一桿「稱仔」〉，描述日本殖民時代市井小民受壓迫的故事。",
      "anchor": "senior-high-school-textbooks"
     },
     {
      "project": "single-dog",
      "title": "The Single Dogs",
      "titleZh": "單身狗們",
+     "subtitle": "Self-Published Illustrated Book",
+     "subtitleZh": "自創圖文書",
      "type": "Illustrated Book",
      "year": "2021",
      "thumb": "images/work/single-dog/sing-book-cover-thumb.webp",
@@ -351,6 +493,8 @@
      "project": "single-dog",
      "title": "The Single Dogs",
      "titleZh": "單身狗們",
+     "subtitle": "Self-Published Illustrated Book",
+     "subtitleZh": "自創圖文書",
      "type": "Illustrated Book",
      "year": "2021",
      "thumb": "images/work/single-dog/sing-book-illustrations-03-thumb.webp",
@@ -365,6 +509,8 @@
      "project": "single-dog",
      "title": "The Single Dogs",
      "titleZh": "單身狗們",
+     "subtitle": "Self-Published Illustrated Book",
+     "subtitleZh": "自創圖文書",
      "type": "Illustrated Book",
      "year": "2021",
      "thumb": "images/work/single-dog/sing-book-illustrations-04-thumb.webp",
@@ -374,6 +520,54 @@
      "label": "Story Illustrations",
      "labelZh": "故事插畫",
      "anchor": "story-illustrations"
+    },
+    {
+     "project": "toofie-story",
+     "title": "Toofie",
+     "titleZh": "牙齒大冒險",
+     "subtitle": "Original Animation Concept",
+     "subtitleZh": "原創動畫概念設計",
+     "type": "Storytelling",
+     "year": "2025",
+     "thumb": "images/work/toofie-story/key-art-thumb.webp",
+     "src": "images/work/toofie-story/key-art.webp",
+     "w": 900,
+     "h": 506,
+     "label": "Toofie sets out across a desert made of sweets, toothbrush in hand.",
+     "labelZh": "Toofie 帶著牙刷，走在甜點組成的沙漠裡。",
+     "anchor": "key-art"
+    },
+    {
+     "project": "toofie-story",
+     "title": "Toofie",
+     "titleZh": "牙齒大冒險",
+     "subtitle": "Original Animation Concept",
+     "subtitleZh": "原創動畫概念設計",
+     "type": "Storytelling",
+     "year": "2025",
+     "thumb": "images/work/toofie-story/tiramisu-canyon-day-thumb.webp",
+     "src": "images/work/toofie-story/tiramisu-canyon-day.webp",
+     "w": 900,
+     "h": 506,
+     "label": "Tiramisu Canyon, day",
+     "labelZh": "提拉米蘇峽谷，白天",
+     "anchor": "world-design"
+    },
+    {
+     "project": "toofie-story",
+     "title": "Toofie",
+     "titleZh": "牙齒大冒險",
+     "subtitle": "Original Animation Concept",
+     "subtitleZh": "原創動畫概念設計",
+     "type": "Storytelling",
+     "year": "2025",
+     "thumb": "images/work/toofie-story/mouthwash-spa-thumb.webp",
+     "src": "images/work/toofie-story/mouthwash-spa.webp",
+     "w": 900,
+     "h": 506,
+     "label": "Mouthwash Spa",
+     "labelZh": "漱口水溫泉",
+     "anchor": "world-design"
     }
    ]
   }
@@ -383,6 +577,8 @@
    "id": "eat-well-yangmei",
    "title": "Eat Well in Yangmei",
    "titleZh": "食在梅好",
+   "subtitle": "Exhibition Design & Illustration",
+   "subtitleZh": "展覽設計與插畫",
    "types": [
     "Character IP",
     "Mascot Design",
@@ -745,6 +941,8 @@
    "id": "red-dragon-fruit",
    "title": "The Metamorphosis of the Little Red Dragon Fruit",
    "titleZh": "小仙紅龍果變形記",
+   "subtitle": "Children's Picture Book",
+   "subtitleZh": "兒童繪本",
    "types": [
     "Books & Publishing"
    ],
@@ -911,6 +1109,8 @@
    "id": "cats-in-competition",
    "title": "Cats in Competition",
    "titleZh": "運動貓貓",
+   "subtitle": "Original Character IP & Merchandise",
+   "subtitleZh": "自創角色 IP 與延伸設計",
    "types": [
     "Character Design",
     "Brand Collaborations",
@@ -1130,8 +1330,10 @@
   },
   {
    "id": "taoyuan-design-cool",
-   "title": "Taoyuan Design Cool – Gift Design",
+   "title": "Taoyuan Design Cool",
    "titleZh": "桃園設計庫伴手禮",
+   "subtitle": "Gift Set Design",
+   "subtitleZh": "伴手禮設計",
    "types": [
     "Packaging & Gifts"
    ],
@@ -1291,6 +1493,8 @@
    "id": "textbook-illustration",
    "title": "Educational Textbook Illustration",
    "titleZh": "課本插畫",
+   "subtitle": "",
+   "subtitleZh": "",
    "types": [
     "Books & Publishing"
    ],
@@ -1337,8 +1541,8 @@
          "thumb": "images/work/textbook-illustration/senior-high-school-01-thumb.webp",
          "w": 1473,
          "h": 2000,
-         "caption": "",
-         "captionZh": "",
+         "caption": "Textbook cover",
+         "captionZh": "課本封面",
          "order": 1.0,
          "column": "",
          "anchor": "senior-high-school-textbooks"
@@ -1354,9 +1558,67 @@
          "thumb": "images/work/textbook-illustration/senior-high-school-02-thumb.webp",
          "w": 1872,
          "h": 1352,
-         "caption": "",
-         "captionZh": "",
+         "caption": "A story about the author and his father, who has dementia",
+         "captionZh": "作者與失智父親的故事",
          "order": 2.0,
+         "column": "",
+         "anchor": "senior-high-school-textbooks"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/textbook-illustration/senior-high-school-03.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/senior-high-school-03-thumb.webp",
+         "w": 1116,
+         "h": 2000,
+         "caption": "“Xiangji Studio” by Gui Youguang (1507–1571), a Ming dynasty writer describing his study and family home. This was my first illustration for Lungteng. The house and its layout had to be historically accurate, but the text gives only fragments, so the publisher consulted experts and I revised the drawing several times. It felt like archaeology, and I had a lot of fun with it.",
+         "captionZh": "〈項脊軒志〉，明代作家歸有光描寫自己的書房與家。這是我第一張幫龍騰畫的圖。插畫裡的房屋和格局必須符合事實，但文章只留下片段的描述，所以出版社請教專家確認，我也配合修改了好幾次。過程很像考古，是我覺得很好玩的經驗。",
+         "order": 3.0,
+         "column": "",
+         "anchor": "senior-high-school-textbooks"
+        },
+        {
+         "src": "images/work/textbook-illustration/senior-high-school-04.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/senior-high-school-04-thumb.webp",
+         "w": 1474,
+         "h": 2000,
+         "caption": "“An Evening Stroll to the Six Bridges to Await the Moon” by Yuan Hongdao (1568–1610), a Ming dynasty writer describing West Lake in spring and by moonlight.",
+         "captionZh": "〈晚遊六橋待月記〉，明代作家袁宏道描寫西湖的春景與月色。",
+         "order": 3.0,
+         "column": "",
+         "anchor": "senior-high-school-textbooks"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/textbook-illustration/senior-high-school-05.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/senior-high-school-05-thumb.webp",
+         "w": 1474,
+         "h": 2000,
+         "caption": "“A Steelyard” tells of ordinary people oppressed under Japanese colonial rule in Taiwan (1895–1945).",
+         "captionZh": "〈一桿「稱仔」〉，描述日本殖民時代市井小民受壓迫的故事。",
+         "order": 4.0,
+         "column": "",
+         "anchor": "senior-high-school-textbooks"
+        },
+        {
+         "src": "images/work/textbook-illustration/senior-high-school-06.webp",
+         "still": "",
+         "thumb": "images/work/textbook-illustration/senior-high-school-06-thumb.webp",
+         "w": 1474,
+         "h": 2000,
+         "caption": "Another illustration for the same lesson",
+         "captionZh": "同一課的另一張插畫",
+         "order": 4.0,
          "column": "",
          "anchor": "senior-high-school-textbooks"
         }
@@ -1378,9 +1640,9 @@
          "thumb": "images/work/textbook-illustration/junior-high-school-02-thumb.webp",
          "w": 2000,
          "h": 424,
-         "caption": "",
-         "captionZh": "",
-         "order": 3.0,
+         "caption": "The author describes the familiar sounds that return to the street again and again.",
+         "captionZh": "作者描述街道上固定會出現的聲音。",
+         "order": 5.0,
          "column": "",
          "anchor": "junior-high-school-textbooks"
         }
@@ -1395,9 +1657,9 @@
          "thumb": "images/work/textbook-illustration/junior-high-school-03-thumb.webp",
          "w": 2000,
          "h": 790,
-         "caption": "",
-         "captionZh": "",
-         "order": 4.0,
+         "caption": "Another illustration for the same lesson",
+         "captionZh": "同一課的另一張插畫",
+         "order": 6.0,
          "column": "",
          "anchor": "junior-high-school-textbooks"
         }
@@ -1412,9 +1674,9 @@
          "thumb": "images/work/textbook-illustration/junior-high-school-04-thumb.webp",
          "w": 2000,
          "h": 923,
-         "caption": "",
-         "captionZh": "",
-         "order": 5.0,
+         "caption": "The hunting philosophy of Taiwan’s Indigenous peoples",
+         "captionZh": "台灣原住民的獵人哲學",
+         "order": 7.0,
          "column": "",
          "anchor": "junior-high-school-textbooks"
         },
@@ -1424,9 +1686,9 @@
          "thumb": "images/work/textbook-illustration/junior-high-school-05-thumb.webp",
          "w": 2000,
          "h": 1513,
-         "caption": "",
-         "captionZh": "",
-         "order": 5.0,
+         "caption": "Another illustration for the same lesson",
+         "captionZh": "同一課的另一張插畫",
+         "order": 7.0,
          "column": "",
          "anchor": "junior-high-school-textbooks"
         }
@@ -1441,9 +1703,9 @@
          "thumb": "images/work/textbook-illustration/junior-high-school-06-thumb.webp",
          "w": 2000,
          "h": 617,
-         "caption": "",
-         "captionZh": "",
-         "order": 6.0,
+         "caption": "The story of Steve Jobs",
+         "captionZh": "賈伯斯的故事",
+         "order": 8.0,
          "column": "",
          "anchor": "junior-high-school-textbooks"
         }
@@ -1458,9 +1720,9 @@
          "thumb": "images/work/textbook-illustration/junior-high-school-07-thumb.webp",
          "w": 2000,
          "h": 530,
-         "caption": "",
-         "captionZh": "",
-         "order": 7.0,
+         "caption": "Another illustration for the same lesson",
+         "captionZh": "同一課的另一張插畫",
+         "order": 9.0,
          "column": "",
          "anchor": "junior-high-school-textbooks"
         }
@@ -1482,9 +1744,9 @@
          "thumb": "images/work/textbook-illustration/elementary-school-01-thumb.webp",
          "w": 2000,
          "h": 1248,
-         "caption": "",
-         "captionZh": "",
-         "order": 8.0,
+         "caption": "A father and his children talk about outer space",
+         "captionZh": "父親和孩子們討論外太空的故事",
+         "order": 10.0,
          "column": "",
          "anchor": "elementary-school-textbooks"
         }
@@ -1499,9 +1761,9 @@
          "thumb": "images/work/textbook-illustration/elementary-school-02-thumb.webp",
          "w": 2000,
          "h": 1513,
-         "caption": "",
-         "captionZh": "",
-         "order": 9.0,
+         "caption": "Another illustration for the same lesson",
+         "captionZh": "同一課的另一張插畫",
+         "order": 11.0,
          "column": "",
          "anchor": "elementary-school-textbooks"
         },
@@ -1511,9 +1773,9 @@
          "thumb": "images/work/textbook-illustration/elementary-school-03-thumb.webp",
          "w": 1326,
          "h": 1622,
-         "caption": "",
-         "captionZh": "",
-         "order": 9.0,
+         "caption": "Another illustration for the same lesson",
+         "captionZh": "同一課的另一張插畫",
+         "order": 11.0,
          "column": "",
          "anchor": "elementary-school-textbooks"
         }
@@ -1528,9 +1790,9 @@
          "thumb": "images/work/textbook-illustration/elementary-school-04-thumb.webp",
          "w": 2000,
          "h": 1248,
-         "caption": "",
-         "captionZh": "",
-         "order": 10.0,
+         "caption": "The story of the Wright brothers",
+         "captionZh": "萊特兄弟的故事",
+         "order": 12.0,
          "column": "",
          "anchor": "elementary-school-textbooks"
         },
@@ -1540,9 +1802,9 @@
          "thumb": "images/work/textbook-illustration/elementary-school-05-thumb.webp",
          "w": 2000,
          "h": 1248,
-         "caption": "",
-         "captionZh": "",
-         "order": 10.0,
+         "caption": "Another illustration for the same lesson",
+         "captionZh": "同一課的另一張插畫",
+         "order": 12.0,
          "column": "",
          "anchor": "elementary-school-textbooks"
         }
@@ -1554,8 +1816,10 @@
   },
   {
    "id": "gift-yangmei",
-   "title": "Yangmei Principal Cat – Souvenir & Gift Design",
-   "titleZh": "揚眉貓校長禮品設計",
+   "title": "Yangmei Principal Cat",
+   "titleZh": "揚眉貓校長",
+   "subtitle": "Mascot & Merchandise Design",
+   "subtitleZh": "吉祥物與周邊設計",
    "types": [
     "Character IP",
     "Mascot Design",
@@ -1824,6 +2088,8 @@
    "id": "moments-of-love",
    "title": "Moments of Love",
    "titleZh": "梅好時刻",
+   "subtitle": "Exhibition Poster & Gift",
+   "subtitleZh": "展覽海報與紀念品",
    "types": [
     "Poster Design",
     "Merchandise",
@@ -1951,6 +2217,8 @@
    "id": "single-dog",
    "title": "The Single Dogs",
    "titleZh": "單身狗們",
+   "subtitle": "Self-Published Illustrated Book",
+   "subtitleZh": "自創圖文書",
    "types": [
     "Illustrated Book",
     "Character Design",
@@ -2168,6 +2436,416 @@
          "order": 9.0,
          "column": "",
          "anchor": "characters-charms"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toofie-story",
+   "title": "Toofie",
+   "titleZh": "牙齒大冒險",
+   "subtitle": "Original Animation Concept",
+   "subtitleZh": "原創動畫概念設計",
+   "types": [
+    "Storytelling",
+    "Characters & IP"
+   ],
+   "typesZh": [
+    "故事創作",
+    "角色與 IP"
+   ],
+   "clientZh": [
+    "學校課程作品"
+   ],
+   "roleZh": "故事發想、角色設計、視覺開發",
+   "summaryZh": [
+    "《牙齒大冒險》是一個原創冒險故事，主角是一顆小牙齒，他想找到牙仙子，把自己變成一枚硬幣。",
+    "一路上，他遇見各種特別的角色，學會不同的方法對抗細菌。旅程的最後他才發現，這趟冒險真正的收穫不是變成硬幣，而是學會勇敢，並且好好照顧自己。"
+   ],
+   "type": "Storytelling",
+   "year": "2025",
+   "client": [
+    "Academic Project"
+   ],
+   "role": "Story Development, Character Design, Visual Development",
+   "partners": [],
+   "creditsZh": [],
+   "summary": [
+    "Toofie is an original adventure story about a little tooth searching for the Tooth Fairy, hoping to turn into a coin. Along the way, he meets unusual characters and discovers different ways to fight bacteria. But his journey leads to an unexpected discovery: the true value of his adventure isn't becoming a coin, but learning to be brave and take care of himself."
+   ],
+   "order": 9.0,
+   "sections": [
+    {
+     "name": "Key Art",
+     "nameZh": "主視覺",
+     "anchor": "key-art",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/toofie-story/key-art.webp",
+         "still": "",
+         "thumb": "images/work/toofie-story/key-art-thumb.webp",
+         "w": 1920,
+         "h": 1080,
+         "caption": "Toofie sets out across a desert made of sweets, toothbrush in hand.",
+         "captionZh": "Toofie 帶著牙刷，走在甜點組成的沙漠裡。",
+         "order": 1.0,
+         "column": "",
+         "anchor": "key-art"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Character Design",
+     "nameZh": "角色設計",
+     "anchor": "character-design",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/toofie-story/character-lineup.webp",
+         "still": "",
+         "thumb": "images/work/toofie-story/character-lineup-thumb.webp",
+         "w": 2000,
+         "h": 1645,
+         "caption": "Character lineup: the dentist, Toofie, the Tooth Fairy, and the mint leaf.",
+         "captionZh": "角色比例圖：牙醫、Toofie、牙仙子、薄荷葉。",
+         "order": 2.0,
+         "column": "",
+         "anchor": "character-design"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/toofie-story/character-turnaround.webp",
+         "still": "",
+         "thumb": "images/work/toofie-story/character-turnaround-thumb.webp",
+         "w": 2000,
+         "h": 1125,
+         "caption": "Toofie turnaround",
+         "captionZh": "Toofie 轉面圖",
+         "order": 3.0,
+         "column": "",
+         "anchor": "character-design"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Expressions & Action Poses",
+     "nameZh": "表情與動作",
+     "anchor": "expressions-action-poses",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/toofie-story/expression-sheet.webp",
+         "still": "",
+         "thumb": "images/work/toofie-story/expression-sheet-thumb.webp",
+         "w": 2000,
+         "h": 1125,
+         "caption": "Expression sheet",
+         "captionZh": "表情設定",
+         "order": 4.0,
+         "column": "",
+         "anchor": "expressions-action-poses"
+        },
+        {
+         "src": "images/work/toofie-story/action-poses.webp",
+         "still": "",
+         "thumb": "images/work/toofie-story/action-poses-thumb.webp",
+         "w": 2000,
+         "h": 1125,
+         "caption": "Action poses",
+         "captionZh": "動作設定",
+         "order": 4.0,
+         "column": "",
+         "anchor": "expressions-action-poses"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Props",
+     "nameZh": "道具設計",
+     "anchor": "props",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/toofie-story/props.webp",
+         "still": "",
+         "thumb": "images/work/toofie-story/props-thumb.webp",
+         "w": 1719,
+         "h": 1568,
+         "caption": "1 Toothpaste Pouch, 2 Brush Blade, 3 Tooth Guard Helmet, 4 Mouthguard Case Car, 5 Floss Wand",
+         "captionZh": "1 牙膏背包　2 牙刷刀　3 牙套頭盔　4 牙套盒車　5 牙線棒魔杖",
+         "order": 5.0,
+         "column": "",
+         "anchor": "props"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "World Design",
+     "nameZh": "場景設計",
+     "anchor": "world-design",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/toofie-story/tiramisu-canyon-day.webp",
+         "still": "",
+         "thumb": "images/work/toofie-story/tiramisu-canyon-day-thumb.webp",
+         "w": 2000,
+         "h": 1125,
+         "caption": "Tiramisu Canyon, day",
+         "captionZh": "提拉米蘇峽谷，白天",
+         "order": 6.0,
+         "column": "",
+         "anchor": "world-design"
+        },
+        {
+         "src": "images/work/toofie-story/tiramisu-canyon-night.webp",
+         "still": "",
+         "thumb": "images/work/toofie-story/tiramisu-canyon-night-thumb.webp",
+         "w": 2000,
+         "h": 1125,
+         "caption": "Tiramisu Canyon, night",
+         "captionZh": "提拉米蘇峽谷，夜晚",
+         "order": 6.0,
+         "column": "",
+         "anchor": "world-design"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/toofie-story/mouthwash-spa.webp",
+         "still": "",
+         "thumb": "images/work/toofie-story/mouthwash-spa-thumb.webp",
+         "w": 2000,
+         "h": 1125,
+         "caption": "Mouthwash Spa",
+         "captionZh": "漱口水溫泉",
+         "order": 7.0,
+         "column": "",
+         "anchor": "world-design"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "road-of-love",
+   "title": "The Road of Love, a Hakka-language EP",
+   "titleZh": "愛的路途",
+   "subtitle": "CD Illustration Design",
+   "subtitleZh": "CD 插畫設計",
+   "types": [
+    "Music, Album Illustration"
+   ],
+   "typesZh": [
+    "音樂、專輯插畫"
+   ],
+   "clientZh": [
+    "葉鈺渟"
+   ],
+   "roleZh": "插畫、視覺概念發想、周邊商品設計",
+   "summaryZh": [
+    "葉鈺渟是一個歌聲很溫柔但是很有自己想法的女生，那天晚上她跟我討論這張EP的理念，其實是說她身邊的女人們故事，她想要鼓勵那些仍被傳統婚姻價值觀所苦的女人們，給予她們勇氣。",
+    "我們談起了對葉鈺渟有意義的圖像─她的貓(曾經蹲在她的腳邊陪她彈吉他)、小鯨魚象徵她的兒子、小星星象徵她的女兒，我對EP插畫的想像就在我們的對話裡慢慢成形。",
+    "EP的封面是一條道路，點出EP主題—愛的路途，EP打開是一個展開的港灣，因為”渟”的意思就是積聚不動的水，那裡有小鯨魚有小星星，而鈺渟就是溫柔保護他們的港，那裡是他們的家。我想要表達的是，外層是自信的前行，內層是一位母親的力量來源。",
+    "在歌詞本的封面我又畫了鈺渟的貓，只是把貓放大了，陪伴小小鈺渟彈吉他。",
+    "她想要用歌帶給女人勇氣，我則是在插畫裡放滿會給這位母親勇氣的象徵性元素，被愛圍繞著創作的媽媽，無庸置疑的溫柔又有力量。"
+   ],
+   "type": "Music, Album Illustration",
+   "year": "2022",
+   "client": [
+    "Yeh Yu-Ting"
+   ],
+   "role": "Illustration, Visual Concept Development, Merchandise Design",
+   "partners": [
+    "Layout & Print Production: Thoodesign"
+   ],
+   "creditsZh": [
+    "EP製作、企劃、詞曲｜葉鈺渟",
+    "錄音、混音｜黃國琳、葉鈺渟",
+    "吉他｜黃黎明、葉鈺渟",
+    "木箱鼓｜阿芳Avon Lai",
+    "大提琴｜孫瑋",
+    "和聲｜葉鈺渟",
+    "插畫設計｜灰塵魚",
+    "裝幀設計｜渡設計"
+   ],
+   "summary": [
+    "Yeh Yu-Ting is a singer with a gentle voice and a strong mind of her own. One evening she told me the idea behind this EP: the stories of the women around her. She wanted to encourage women who still struggle under traditional views of marriage, and to give them courage.",
+    "We talked about the images that matter to her: her cat, who used to sit at her feet while she played guitar; a little whale for her son; and a little star for her daughter. My ideas for the illustrations took shape during that conversation.",
+    "The cover shows a road, echoing the EP's title. It opens into a harbor, because the character \"渟\" in her name means still, gathered water. The little whale and the little star are there, and Yu-Ting is the gentle harbor that protects them. It is their home. The outside shows a woman walking forward with confidence; the inside shows where a mother's strength comes from.",
+    "On the cover of the lyric booklet I drew her cat again, this time much larger, keeping a tiny Yu-Ting company as she plays guitar.",
+    "She wanted her songs to give women courage. I filled the illustrations with symbols that would give courage to her: a mother who creates, surrounded by love, both gentle and strong."
+   ],
+   "order": 10.0,
+   "sections": [
+    {
+     "name": "EP Packaging",
+     "nameZh": "EP 裝幀",
+     "anchor": "ep-packaging",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/road-of-love/ep-cover.webp",
+         "still": "",
+         "thumb": "images/work/road-of-love/ep-cover-thumb.webp",
+         "w": 2000,
+         "h": 1325,
+         "caption": "Cover: walking down the road with her guitar",
+         "captionZh": "封面：抱著吉他往前走的路",
+         "order": 1.0,
+         "column": "",
+         "anchor": "ep-packaging"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/road-of-love/ep-open.webp",
+         "still": "",
+         "thumb": "images/work/road-of-love/ep-open-thumb.webp",
+         "w": 2000,
+         "h": 1325,
+         "caption": "The case opens into a harbor with a little whale and stars.",
+         "captionZh": "打開後是一座港灣，有小鯨魚和星星。",
+         "order": 2.0,
+         "column": "",
+         "anchor": "ep-packaging"
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/road-of-love/ep-disc.webp",
+         "still": "",
+         "thumb": "images/work/road-of-love/ep-disc-thumb.webp",
+         "w": 2000,
+         "h": 1325,
+         "caption": "The disc",
+         "captionZh": "CD 光碟",
+         "order": 3.0,
+         "column": "",
+         "anchor": "ep-packaging"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Lyric Booklet",
+     "nameZh": "歌詞本",
+     "anchor": "lyric-booklet",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/road-of-love/lyric-booklet-cover.webp",
+         "still": "",
+         "thumb": "images/work/road-of-love/lyric-booklet-cover-thumb.webp",
+         "w": 2000,
+         "h": 1325,
+         "caption": "Lyric booklet cover",
+         "captionZh": "歌詞本封面",
+         "order": 4.0,
+         "column": "",
+         "anchor": "lyric-booklet"
+        },
+        {
+         "src": "images/work/road-of-love/lyric-booklet-inside.webp",
+         "still": "",
+         "thumb": "images/work/road-of-love/lyric-booklet-inside-thumb.webp",
+         "w": 2000,
+         "h": 1325,
+         "caption": "Inside the lyric booklet",
+         "captionZh": "歌詞本內頁",
+         "order": 4.0,
+         "column": "",
+         "anchor": "lyric-booklet"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Illustration",
+     "nameZh": "插畫",
+     "anchor": "illustration",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/road-of-love/illustration-bird.webp",
+         "still": "",
+         "thumb": "images/work/road-of-love/illustration-bird-thumb.webp",
+         "w": 970,
+         "h": 937,
+         "caption": "The singer's voice is like a gentle bird, flying over the streets she cares about.",
+         "captionZh": "歌手的聲音像一隻輕柔的鳥，飛過那些她在乎的街道。",
+         "order": 5.0,
+         "column": "",
+         "anchor": "illustration"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Gift Face Masks",
+     "nameZh": "禮品口罩",
+     "anchor": "gift-face-masks",
+     "rows": [
+      {
+       "type": "row",
+       "items": [
+        {
+         "src": "images/work/road-of-love/gift-masks.webp",
+         "still": "",
+         "thumb": "images/work/road-of-love/gift-masks-thumb.webp",
+         "w": 2000,
+         "h": 1325,
+         "caption": "The EP came out during the COVID-19 pandemic, and the singer wanted to give face masks to her fans, so I turned the EP illustrations into mask designs.",
+         "captionZh": "EP 在疫情期間發行，歌手希望送口罩給歌迷，所以我把 EP 的插畫延伸成口罩設計。",
+         "order": 6.0,
+         "column": "",
+         "anchor": "gift-face-masks"
         }
        ]
       }
